@@ -2,9 +2,9 @@
   "file_name": "Puttitada_Pruetchayakul",
   "email": "graciepiewppiew@gmail.com",
   "corresponding_name": "Puttitada Pruetchayakul",
-  "poster_title": "Docking-based prioritisation of Riceberry bran constituents against human α-glucosidase and α-amylase for by-product valorisation",
+  "poster_title": "In silico binding between Riceberry rice bran constituents and human carbohydrate-metabolizing enzymes",
   "en": {
-    "title": "Docking-based prioritisation of Riceberry bran constituents against human α-glucosidase and α-amylase for by-product valorisation",
+    "title": "In silico binding between Riceberry rice bran constituents and human carbohydrate-metabolizing enzymes",
     "kw_label": "Keywords",
     "authors": [
       {
@@ -20,39 +20,39 @@
     "sections": [
       [
         "Rationale",
-        "Riceberry bran, a low-value by-product of Thai rice milling, contains anthocyanins, γ-oryzanol, vitamin E and phenolic acids. Anthocyanins from pigmented rice inhibit the starch-digesting enzymes α-glucosidase and α-amylase in vitro. Which to extract and assay first is unresolved: they have never been compared on the human enzymes."
+        "Inhibition of α-amylase and α-glucosidase is a common mechanism of blood-sugar-lowering drugs such as acarbose, which delays starch digestion in the gut lumen and lowers postprandial glucose. Riceberry bran, a low-value rice-milling by-product, reportedly inhibits both enzymes, but which constituent is mainly responsible is unclear."
       ],
       [
         "Objective",
-        "To prioritise eleven Riceberry bran constituents by predicted binding to human maltase-glucoamylase (MGAM) and pancreatic α-amylase (HPA), alongside the solubility a food ingredient needs."
+        "To rank eleven reported Riceberry bran constituents by predicted binding to human maltase-glucoamylase (MGAM) and pancreatic α-amylase (HPA), with the water solubility an inhibitor needs in the gut lumen."
       ],
       [
         "Methods",
-        "MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared at pH 7.4; compounds were docked into the acarbose site with AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seeds, 78 runs). Re-docking crystal acarbose validated the protocol. Contact residues and physicochemical properties were analysed."
+        "All work was computational. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico: waters and ligands removed, missing atoms rebuilt, protonation set for pH 7.4. Compounds were docked into the acarbose site with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 78 runs), then ranked by mean binding energy on MGAM and by calculated logP."
       ],
       [
         "Results",
-        "Re-docked acarbose reproduced its crystal pose (RMSD 2.04–2.06 Å; −7.81 kcal/mol on MGAM, −8.69 on HPA). γ-Oryzanol esters bound most tightly (cycloartenyl ferulate −8.87 ± 0.12 on MGAM, −10.52 ± 0.09 on HPA) but were strongly lipophilic (logP > 10). Cyanidin-3-O-glucoside (−7.71 ± 0.02; −8.09 ± 0.02) and peonidin-3-O-glucoside (−7.64; −8.09) ranked next, hydrogen-bonded the catalytic acids of both enzymes (Asp443/Asp542 and Asp197/Glu233), and were the only water-soluble front-runners (logP < 0.7)."
+        "γ-Oryzanol esters ranked first (cycloartenyl ferulate −8.87 ± 0.12 kcal/mol on MGAM, −10.52 ± 0.09 on HPA) but were strongly lipophilic (logP > 10). The anthocyanins cyanidin-3-O-glucoside (−7.71 ± 0.02, −8.09 ± 0.02) and peonidin-3-O-glucoside ranked next, hydrogen-bonded the catalytic acids of both enzymes, and were the only high-ranking compounds with logP below 0.7. Re-docked acarbose reproduced its crystal pose (RMSD 2.04–2.06 Å), validating the protocol."
       ],
       [
         "Conclusion",
-        "Within this panel the anthocyanins combine high predicted binding with food-compatible solubility; the tightest binders do not. Docking ranks predicted binding only; potency and selectivity require assay confirmation."
+        "Both enzymes act inside the gut lumen, so an inhibitor must dissolve there rather than be absorbed: the γ-oryzanol esters cannot, the anthocyanins can. Docking predicts binding, not potency."
       ],
       [
         "Application",
-        "The ranking identifies the acidified aqueous, anthocyanin-rich fraction, not whole bran or the oil fraction, as the one to carry forward, and defines the two-enzyme IC50 comparison needed to test it."
+        "The acidified aqueous, anthocyanin-rich fraction will be assayed for IC50 on both enzymes against acarbose before any food use."
       ]
     ],
     "keywords": [
       "Riceberry bran",
       "anthocyanin",
-      "γ-oryzanol",
       "α-glucosidase",
+      "α-amylase",
       "molecular docking"
     ]
   },
   "th": {
-    "title": "การจัดลำดับความสำคัญของสารในรำข้าวไรซ์เบอร์รี่ต่อเอนไซม์แอลฟา-กลูโคซิเดสและแอลฟา-อะไมเลสของมนุษย์ด้วยการจำลองการจับโมเลกุล เพื่อเพิ่มมูลค่าผลพลอยได้จากการสีข้าว",
+    "title": "การศึกษาการจับระดับโมเลกุลด้วยคอมพิวเตอร์ระหว่างสารในรำข้าวไรซ์เบอร์รี่กับเอนไซม์ย่อยคาร์โบไฮเดรตของมนุษย์",
     "kw_label": "คำสำคัญ",
     "authors": [
       {
@@ -68,34 +68,34 @@
     "sections": [
       [
         "หลักการและเหตุผล",
-        "รำข้าวไรซ์เบอร์รี่เป็นผลพลอยได้มูลค่าต่ำจากการสีข้าวของไทย ประกอบด้วยแอนโทไซยานิน แกมมา-โอริซานอล วิตามินอี และกรดฟีนอลิก มีรายงานการทดลองในหลอดทดลองว่าแอนโทไซยานินจากข้าวสียับยั้งเอนไซม์ย่อยแป้งคือแอลฟา-กลูโคซิเดสและแอลฟา-อะไมเลสได้ แต่ยังไม่ทราบว่าควรสกัดและทดสอบสารตัวใดก่อน เพราะยังไม่เคยมีการเปรียบเทียบสารเหล่านี้ด้วยกันเองบนเอนไซม์ของมนุษย์"
+        "การยับยั้งเอนไซม์แอลฟา-อะไมเลสและแอลฟา-กลูโคซิเดสเป็นกลไกของยาควบคุมระดับน้ำตาลในเลือด เช่น อะคาร์โบส ซึ่งชะลอการย่อยแป้งภายในช่องว่างของลำไส้ และช่วยควบคุมระดับน้ำตาลหลังมื้ออาหารในผู้ป่วยเบาหวาน รำข้าวไรซ์เบอร์รี่เป็นผลพลอยได้มูลค่าต่ำจากการสีข้าวของไทย และมีรายงานว่ายับยั้งเอนไซม์ทั้งสองชนิดได้ แต่ยังไม่ทราบว่าสารชนิดใดในรำเป็นตัวออกฤทธิ์หลัก"
       ],
       [
         "วัตถุประสงค์",
-        "เพื่อจัดลำดับความสำคัญของสาร 11 ชนิดที่มีรายงานในรำข้าวไรซ์เบอร์รี่ ตามการจับที่ทำนายได้กับเอนไซม์มอลเทส-กลูโคอะไมเลส (MGAM) และแอลฟา-อะไมเลสจากตับอ่อน (HPA) ของมนุษย์ ร่วมกับความสามารถในการละลายที่ส่วนผสมอาหารจำเป็นต้องมี"
+        "เพื่อจัดลำดับสารที่มีรายงานในรำข้าวไรซ์เบอร์รี่ 11 ชนิด ตามค่าการจับที่ทำนายได้กับเอนไซม์มอลเทส-กลูโคอะไมเลส (MGAM) และแอลฟา-อะไมเลสจากตับอ่อน (HPA) ของมนุษย์ ร่วมกับความสามารถในการละลายน้ำซึ่งจำเป็นต่อการออกฤทธิ์ในช่องว่างของลำไส้"
       ],
       [
         "วิธีการศึกษา",
-        "เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ที่ pH 7.4 แล้วทำ molecular docking เข้าตำแหน่งจับของอะคาร์โบสด้วย AutoDock Vina 1.2.7 (exhaustiveness 16 ทำซ้ำอิสระ 3 รอบ รวม 78 การทดลอง) ตรวจสอบความถูกต้องด้วยการ re-docking อะคาร์โบสจากผลึก พร้อมวิเคราะห์กรดอะมิโนที่สัมผัส ประสิทธิภาพการจับต่ออะตอม และสมบัติทางเคมีกายภาพ"
+        "การศึกษานี้เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด ไม่มีการทดลองในห้องปฏิบัติการ เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ด้วยวิธีการทางคอมพิวเตอร์ ได้แก่ การลบโมเลกุลน้ำและลิแกนด์ เติมอะตอมที่ขาดหาย และกำหนดสถานะโปรตอนที่ pH 7.4 จากนั้นทำ molecular docking เข้าตำแหน่งจับของอะคาร์โบสด้วยโปรแกรม AutoDock Vina 1.2.7 (exhaustiveness 16 ทำซ้ำ 3 รอบ รวม 78 การทดลอง) จัดลำดับสารตามค่าพลังงานการจับเฉลี่ยบน MGAM แล้วจึงพิจารณาค่า logP ที่คำนวณได้ พร้อมบันทึกกรดอะมิโนที่สัมผัส"
       ],
       [
         "ผลการศึกษา",
-        "อะคาร์โบสที่ re-dock กลับเข้าตำแหน่งเดิมในผลึก (RMSD 2.04–2.06 อังสตรอม; −7.81 กิโลแคลอรีต่อโมลบน MGAM และ −8.69 บน HPA) เอสเทอร์ของแกมมา-โอริซานอลจับแน่นที่สุด (ไซโคลอาร์ทีนิลเฟรูเลต −8.87 ± 0.12 บน MGAM และ −10.52 ± 0.09 บน HPA) แต่ชอบไขมันสูงมาก (logP > 10) รองลงมาคือไซยานิดิน-3-โอ-กลูโคไซด์ (−7.71 ± 0.02; −8.09 ± 0.02) และพีโอนิดิน-3-โอ-กลูโคไซด์ (−7.64; −8.09) ซึ่งสร้างพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยา Asp443 และ Asp542 ของ MGAM และ Asp197 และ Glu233 ของ HPA ทั้งยังเป็นสารอันดับต้นเพียงกลุ่มเดียวที่ละลายน้ำได้ (logP < 0.7) ส่วนกรดฟีนอลิกจับได้อ่อน (−6.6 ถึง −5.6)"
+        "เอสเทอร์ของแกมมา-โอริซานอลจับได้แน่นที่สุด โดยไซโคลอาร์ทีนิลเฟรูเลตมีค่า −8.87 ± 0.12 กิโลแคลอรีต่อโมลบน MGAM และ −10.52 ± 0.09 บน HPA แต่ชอบไขมันสูงมาก (logP มากกว่า 10) รองลงมาคือไซยานิดิน-3-โอ-กลูโคไซด์ (−7.71 ± 0.02 และ −8.09 ± 0.02) และพีโอนิดิน-3-โอ-กลูโคไซด์ (−7.64 ± 0.01 และ −8.09 ± 0.01) ซึ่งสร้างพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของเอนไซม์ทั้งสองชนิด และเป็นสารอันดับต้นกลุ่มเดียวที่มีค่า logP ต่ำกว่า 0.7 ส่วนกรดฟีนอลิกจับได้อ่อนที่สุด การ re-docking อะคาร์โบสจากผลึกให้ตำแหน่งเดิม (RMSD 2.04–2.06 อังสตรอม) ยืนยันความถูกต้องของวิธี"
       ],
       [
         "สรุปผล",
-        "ในกลุ่มสารที่ศึกษา แอนโทไซยานินมีทั้งค่าการจับที่ทำนายได้สูงและละลายน้ำได้เหมาะกับการใช้ในอาหาร ต่างจากสารที่จับแน่นที่สุด ทั้งนี้ค่า docking เป็นการจัดลำดับการจับที่ทำนายได้ ไม่สามารถบอกความแรงในการยับยั้งหรือความจำเพาะต่อเอนไซม์ ซึ่งต้องยืนยันด้วยการทดสอบเอนไซม์แต่ละตัว"
+        "เอนไซม์ทั้งสองชนิดออกฤทธิ์ภายในช่องว่างของลำไส้ สารยับยั้งจึงต้องละลายอยู่ในบริเวณดังกล่าว ไม่จำเป็นต้องถูกดูดซึม เอสเทอร์ของแกมมา-โอริซานอลที่ชอบไขมันจึงใช้ไม่ได้ ขณะที่แอนโทไซยานินใช้ได้ ทั้งนี้ค่า docking บอกการจับที่ทำนายได้ ไม่ใช่ความแรงในการยับยั้ง"
       ],
       [
         "การนำไปประยุกต์ใช้",
-        "ผลการจัดลำดับชี้ว่าควรเลือกส่วนสกัดน้ำที่เป็นกรดซึ่งมีแอนโทไซยานินสูง แทนที่จะใช้รำทั้งหมดหรือส่วนน้ำมัน ไปพัฒนาต่อ และกำหนดรูปแบบการทดสอบค่า IC50 บนเอนไซม์ทั้งสองตัวที่ต้องทำต่อไป"
+        "ขั้นต่อไปคือนำส่วนสกัดน้ำที่เป็นกรดซึ่งมีแอนโทไซยานินสูงไปหาค่า IC50 กับเอนไซม์ทั้งสองชนิดเทียบกับอะคาร์โบส เพื่อให้ได้ข้อมูลที่จำเป็นก่อนการนำไปใช้ในอาหาร"
       ]
     ],
     "keywords": [
       "รำข้าวไรซ์เบอร์รี่",
       "แอนโทไซยานิน",
-      "แกมมา-โอริซานอล",
       "แอลฟา-กลูโคซิเดส",
+      "แอลฟา-อะไมเลส",
       "การจำลองการจับโมเลกุล"
     ]
   }

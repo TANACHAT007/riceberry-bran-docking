@@ -105,17 +105,19 @@ def main(url=""):
     xr = X0 + COL + 2.0
     yb = heading(sl, X0, y, COL, "A BY-PRODUCT WORTH MINING")
     text(sl, X0, yb, COL, 13, [
-        [N("Starch becomes glucose via pancreatic "), B("α-amylase"), N(" and intestinal "), B("α-glucosidase"),
-         N(". Acarbose slows both, but is poorly tolerated (flatulence 74% vs 29% on placebo, US label).")],
+        [N("Inhibiting pancreatic "), B("α-amylase"), N(" and intestinal "), B("α-glucosidase"),
+         N(" is how blood-sugar drugs such as acarbose work: starch is digested more slowly in the gut lumen, "
+           "so glucose rises less after a meal. Acarbose does this well but is poorly tolerated "
+           "(flatulence 74% vs 29% on placebo, US label).")],
         [B("Riceberry bran", color=BERRY), N(" is a low-value by-product of Thai rice milling. Pigmented-rice anthocyanins are "
          "already known "), B("from in vitro work"), N(" to inhibit both enzymes (Akkarachiyasit et al., 2010).")],
-        [N("Bran carries many candidates at once, and a food ingredient must also "), B("dissolve where the enzymes are"),
-         N(". These have never been compared on the human enzymes.")],
+        [N("Bran carries many candidates at once, and they have never been compared on the human enzymes.")],
     ], size=27)
     yb2 = heading(sl, xr, y, COL, "THE QUESTION", BERRY)
     text(sl, xr, yb2, COL, 8.0, [
         [N("Riceberry bran, a "), B("low-value by-product", color=BERRY), N(" of Thai rice mills, carries anthocyanins, γ-oryzanol, vitamin E and phenolic acids.")],
-        [B("Which fraction should a food project extract and assay first?"), N(" That is the question this screen answers.")]], size=27)
+        [B("Which constituent carries the activity, and can it work where the enzymes are?"),
+          N(" That is the question this screen answers.")]], size=27)
     panel(sl, xr, yb2 + 8.4, COL, 4.8, PALE)
     text(sl, xr + 0.8, yb2 + 8.8, COL - 1.6, 4.0, [
         [B("11 bran constituents ranked on both human enzymes, scoring predicted binding ", color=BERRY), B("and solubility together", color=BERRY)]], size=29)
@@ -151,20 +153,20 @@ def main(url=""):
     picture(sl, FIG / "pose_HPA_cyanidin_3_O_glucoside.png", xr3 + wr / 2 + 0.3, yb, w=wr / 2 - 0.3)
     text(sl, xr3, yb + 13.3, wr, 2.8, [[B("Fig. 2 "), N("Cyanidin-3-O-glucoside (purple) in α-glucosidase (left) and α-amylase (right). "
          "Gold = catalytic residues, green = hydrogen-bond partners.")]], size=24)
-    panel(sl, xr3, yb + 16.3, wr, 19.6, PALE, BERRY)
-    text(sl, xr3 + 0.9, yb + 16.7, wr - 1.8, 18.8, [
+    panel(sl, xr3, yb + 16.3, wr, 18.6, PALE, BERRY)
+    text(sl, xr3 + 0.9, yb + 16.7, wr - 1.8, 17.8, [
         [B("The tightest binder is not the usable one", color=GOLD, size=30)],
         [N(f"γ-Oryzanol esters topped the ranking (cycloartenyl ferulate {cf['MGAM']['mean']:.2f} / {cf['HPA']['mean']:.2f} kcal/mol)".replace("-", "\u2212")
-           + ", but with logP > 10 they will not dissolve in the gut lumen, and they sit in the bran's oil fraction.")],
+           + ", but their logP above 10 keeps them in the bran's oil fraction.")],
+        [B("Solubility decides which one is usable", color=LEAF, size=30)],
+        [N("Both enzymes work "), B("inside the gut lumen"), N(", so an inhibitor has to dissolve there and does not need to be "
+           "absorbed — the reason acarbose works although almost none of it reaches the blood.")],
         [B("Anthocyanins are the only soluble front-runners", color=BERRY, size=30)],
         [N(f"Cyanidin-3-O-glucoside ({c3g['MGAM']['mean']:.2f} / {c3g['HPA']['mean']:.2f}) and peonidin-3-O-glucoside "
            f"({p3g['MGAM']['mean']:.2f} / {p3g['HPA']['mean']:.2f}) ranked next".replace("-", "\u2212")
            + f", hydrogen-bonded the catalytic acids {res('ASP443')}/{res('ASP542')} and {res('ASP197')}/{res('GLU233')}, "
-             "and were the only high-ranking compounds with logP < 0.7.")],
-        [B("Size inflates the score, so efficiency was scored too", color=NAVY, size=30)],
-        [N(f"Across the panel the predicted affinity rose with molecular size (Pearson r = {r_mgam:.2f}, p = {p_mgam:.3f} on MGAM; "
-           f"r = {r_hpa:.2f}, p = {p_hpa:.4f} on HPA). Per heavy atom the anthocyanins bind more efficiently than the γ-oryzanol esters "
-           f"({c3g['MGAM']['LE']:.2f} vs {cf['MGAM']['LE']:.2f} kcal/mol/atom on MGAM) and than acarbose ({acb['MGAM']['LE']:.2f}).")],
+             "and were the only high-ranking compounds with logP < 0.7. Scores also rise with molecular size "
+             f"(r = {r_mgam:.2f} / {r_hpa:.2f}), so ligand efficiency was scored as well.")],
     ], size=25, space=0.38)
 
     # ============ Row 4: from screen to bench to product ============
