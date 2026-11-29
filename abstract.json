@@ -2,9 +2,9 @@
   "file_name": "Puttitada_Pruetchayakul",
   "email": "graciepiewppiew@gmail.com",
   "corresponding_name": "Puttitada Pruetchayakul",
-  "poster_title": "In silico binding between Riceberry rice bran constituents and human carbohydrate-metabolizing enzymes",
+  "poster_title": "In silico binding between Riceberry rice bran's constituents and carbohydrate-metabolizing enzymes",
   "en": {
-    "title": "In silico binding between Riceberry rice bran constituents and human carbohydrate-metabolizing enzymes",
+    "title": "In silico binding between Riceberry rice bran's constituents and carbohydrate-metabolizing enzymes",
     "kw_label": "Keywords",
     "authors": [
       {
@@ -20,7 +20,7 @@
     "sections": [
       [
         "Rationale",
-        "Inhibition of α-amylase and α-glucosidase is a common mechanism of blood-sugar-lowering drugs such as acarbose, which delays starch digestion in the gut lumen and lowers postprandial glucose. Riceberry bran, a low-value rice-milling by-product, reportedly inhibits both enzymes, but which constituent is mainly responsible is unclear."
+        "Inhibition of α-amylase and α-glucosidase is a common mechanism of blood-sugar-control drugs such as acarbose. Previous studies show that Riceberry rice bran extract can also inhibit these enzymes. However, it is unclear which bioactive compounds in the bran extract play a major role."
       ],
       [
         "Objective",
@@ -52,7 +52,7 @@
     ]
   },
   "th": {
-    "title": "การศึกษาการจับระดับโมเลกุลด้วยคอมพิวเตอร์ระหว่างสารในรำข้าวไรซ์เบอร์รี่กับเอนไซม์ย่อยคาร์โบไฮเดรตของมนุษย์",
+    "title": "การจับระดับโมเลกุลด้วยคอมพิวเตอร์ระหว่างสารในรำข้าวไรซ์เบอร์รี่กับเอนไซม์ที่ย่อยคาร์โบไฮเดรต",
     "kw_label": "คำสำคัญ",
     "authors": [
       {
@@ -68,7 +68,7 @@
     "sections": [
       [
         "หลักการและเหตุผล",
-        "การยับยั้งเอนไซม์แอลฟา-อะไมเลสและแอลฟา-กลูโคซิเดสเป็นกลไกของยาลดน้ำตาลในเลือด เช่น อะคาร์โบส ซึ่งชะลอการย่อยแป้งในลำไส้และลดระดับน้ำตาลหลังมื้ออาหาร รำข้าวไรซ์เบอร์รี่เป็นผลพลอยได้มูลค่าต่ำจากการสีข้าวและมีรายงานว่ายับยั้งเอนไซม์ทั้งสองชนิดได้ แต่ยังไม่ทราบว่าสารใดเป็นตัวออกฤทธิ์หลัก"
+        "การยับยั้งเอนไซม์แอลฟา-อะไมเลสและแอลฟา-กลูโคซิเดสเป็นกลไกของยาควบคุมระดับน้ำตาลในเลือด เช่น อะคาร์โบส มีรายงานก่อนหน้านี้ว่าสารสกัดจากรำข้าวไรซ์เบอร์รี่ยับยั้งเอนไซม์ทั้งสองชนิดได้เช่นกัน อย่างไรก็ตาม ยังไม่ทราบว่าสารออกฤทธิ์ชนิดใดในสารสกัดเป็นตัวออกฤทธิ์หลัก"
       ],
       [
         "วัตถุประสงค์",
@@ -76,19 +76,19 @@
       ],
       [
         "วิธีการศึกษา",
-        "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด ไม่มีการทดลองในห้องปฏิบัติการ เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ในคอมพิวเตอร์ โดยลบน้ำและลิแกนด์ เติมอะตอมที่ขาด และกำหนดสถานะโปรตอนที่ pH 7.4 ทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 78 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM แล้วพิจารณาค่า logP"
+        "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ในคอมพิวเตอร์ที่ pH 7.4 แล้วทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 78 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM และค่า logP"
       ],
       [
         "ผลการศึกษา",
-        "เอสเทอร์ของแกมมา-โอริซานอลจับแน่นที่สุด (ไซโคลอาร์ทีนิลเฟรูเลต −8.87 ± 0.12 และ −10.52 ± 0.09 กิโลแคลอรีต่อโมล บน MGAM และ HPA) แต่ logP มากกว่า 10 รองลงมาคือไซยานิดิน-3-โอ-กลูโคไซด์ (−7.71 ± 0.02 และ −8.09 ± 0.02) และพีโอนิดิน-3-โอ-กลูโคไซด์ ซึ่งจับพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของทั้งสองเอนไซม์ และเป็นสารอันดับต้นกลุ่มเดียวที่ logP ต่ำกว่า 0.7 การ re-docking อะคาร์โบสจากผลึกได้ตำแหน่งเดิม (RMSD 2.04–2.06 อังสตรอม) ยืนยันความถูกต้องของวิธี"
+        "เอสเทอร์ของแกมมา-โอริซานอลจับแน่นที่สุด (−8.87 ถึง −10.52 กิโลแคลอรีต่อโมล) แต่ logP สูงกว่า 10 รองลงมาคือแอนโทไซยานินสองชนิด ได้แก่ ไซยานิดิน-3-โอ-กลูโคไซด์ และพีโอนิดิน-3-โอ-กลูโคไซด์ (−7.64 ถึง −8.09) ซึ่งจับพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของทั้งสองเอนไซม์ และเป็นกลุ่มเดียวในอันดับต้นที่ logP ต่ำกว่า 0.7 การ re-docking อะคาร์โบสได้ตำแหน่งเดิม (RMSD 2.04–2.06 อังสตรอม) ยืนยันวิธี"
       ],
       [
         "สรุปผล",
-        "เอนไซม์ทั้งสองออกฤทธิ์ภายในลำไส้ สารยับยั้งจึงต้องละลายน้ำบริเวณนั้นโดยไม่ต้องถูกดูดซึม แกมมา-โอริซานอลจึงใช้ไม่ได้ ส่วนแอนโทไซยานินใช้ได้ ค่า docking บอกการจับ ไม่ใช่ความแรง"
+        "เอนไซม์ทั้งสองออกฤทธิ์ในลำไส้ สารยับยั้งจึงต้องละลายน้ำบริเวณนั้น ไม่ต้องถูกดูดซึม แกมมา-โอริซานอลจึงใช้ไม่ได้ ส่วนแอนโทไซยานินใช้ได้ ค่า docking บอกการจับ ไม่ใช่ความแรง"
       ],
       [
         "การนำไปประยุกต์ใช้",
-        "ขั้นต่อไปคือหาค่า IC50 ของส่วนสกัดน้ำที่เป็นกรดซึ่งมีแอนโทไซยานินสูง กับเอนไซม์ทั้งสองชนิดเทียบกับอะคาร์โบส"
+        "ขั้นต่อไปคือหาค่า IC50 ของส่วนสกัดน้ำที่เป็นกรดกับเอนไซม์ทั้งสองเทียบกับอะคาร์โบส"
       ]
     ],
     "keywords": [

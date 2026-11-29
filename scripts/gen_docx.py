@@ -38,12 +38,15 @@ def para(d, align=WD_ALIGN_PARAGRAPH.JUSTIFY, after=6):
     return p
 
 
-def block(d, L, font, title_size, body_size, small_size, upper):
+def block(d, L, font, title_size, body_size, small_size, upper, second_title=None):
     for _ in range(2):                          # spacers: space-before is ignored at the top of a page,
         sp = para(d, WD_ALIGN_PARAGRAPH.CENTER, 0)  # and the template's banner reaches 2.56 cm down the page
         run(sp, "", font, 16)
     p = para(d, WD_ALIGN_PARAGRAPH.CENTER, 8)
     run(p, L["title"].upper().replace("Α", "α") if upper else L["title"], font, title_size, bold=True)
+    if second_title:                       # the official example carries the English title on the Thai page too
+        p = para(d, WD_ALIGN_PARAGRAPH.CENTER, 8)
+        run(p, second_title.upper().replace("Α", "α"), "Arial", 11, bold=True)
     p = para(d, WD_ALIGN_PARAGRAPH.CENTER, 0)
     for i, au in enumerate(L["authors"]):
         if i: run(p, ", ", font, body_size)
@@ -59,7 +62,12 @@ def block(d, L, font, title_size, body_size, small_size, upper):
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
     run(p, L["kw_label"] + ": ", font, small_size, bold=True); run(p, ", ".join(L["keywords"]), font, small_size)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
-    run(p, "*Corresponding author: ", font, small_size, bold=True); run(p, A["email"], font, small_size)
+    if upper:                              # English page: "*Corresponding email: ..." as in the example
+        run(p, "*Corresponding email: ", font, small_size, bold=True)
+        run(p, A["email"], font, small_size)
+    else:                                  # Thai page: name, then the e-mail
+        run(p, "*Corresponding author: ", font, small_size, bold=True)
+        run(p, f"{L['authors'][0]['name']}/ E-mail: {A['email']}", font, small_size)
 
 
 def words(L):
@@ -72,7 +80,7 @@ if __name__ == "__main__":
     block(d, en, "Arial", 11, 11, 11, True)
     d.save(OUT / f"Abstract_{A['file_name']}_EN.docx")
     d = blank(ROOT / "templates" / "th.docx")
-    block(d, th, "TH Sarabun New", 18, 16, 14, False)
+    block(d, th, "TH Sarabun New", 18, 16, 14, False, second_title=en["title"])
     d.add_page_break()
     block(d, en, "Arial", 11, 11, 11, True)
     d.save(OUT / f"Abstract_{A['file_name']}.docx")
