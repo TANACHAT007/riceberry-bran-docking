@@ -4,7 +4,7 @@ from pathlib import Path
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
-from docx.shared import Pt
+from docx.shared import Pt, Cm
 
 ROOT = Path(__file__).resolve().parent.parent
 A = json.loads((ROOT / "abstract.json").read_text())
@@ -73,6 +73,10 @@ def block(d, L, font, title_size, body_size, small_size, upper, second_title=Non
     for i, (head, text) in enumerate(L["sections"]):
         run(p, ("" if i == 0 else " ") + head + ": ", font, body_size, bold=True); run(p, text, font, body_size)
     borders(p, ("top", "left", "bottom", "right"))          # box around the abstract body
+    p.paragraph_format.left_indent = Cm(0.35)               # keep the text off the box edges
+    p.paragraph_format.right_indent = Cm(0.35)
+    p.paragraph_format.space_before = Pt(6)
+    p.paragraph_format.space_after = Pt(8)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
     run(p, L["kw_label"] + ": ", font, small_size, bold=True); run(p, ", ".join(L["keywords"]), font, small_size)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
