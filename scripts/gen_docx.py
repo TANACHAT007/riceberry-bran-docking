@@ -39,15 +39,30 @@ def para(d, align=WD_ALIGN_PARAGRAPH.JUSTIFY, after=6):
 
 
 
-def borders(p, sides, sz=6, space=8):
-    """Draw paragraph borders, as the official example does around the abstract body."""
+def box_table(d, width_cm=16.87):
+    """A one-cell table with single borders, exactly as the official template draws the box."""
+    t = d.add_table(rows=1, cols=1)
+    t.autofit = False
+    tblPr = t._tbl.tblPr
+    w = tblPr.makeelement(qn("w:tblW"), {qn("w:w"): str(int(width_cm * 567)), qn("w:type"): "dxa"})
+    tblPr.append(w)
+    cell = t.rows[0].cells[0]
+    cell.width = Cm(width_cm)
+    tcPr = cell._tc.get_or_add_tcPr()
+    bd = tcPr.makeelement(qn("w:tcBorders"), {})
+    for side in ("top", "left", "bottom", "right"):
+        bd.append(bd.makeelement(qn(f"w:{side}"), {
+            qn("w:val"): "single", qn("w:sz"): "4", qn("w:color"): "000000"}))
+    tcPr.append(bd)
+    return cell.paragraphs[0]
+
+
+def rule_above(p):
+    """Single line above the corresponding-author line, as in the official example."""
     pPr = p._p.get_or_add_pPr()
     bdr = pPr.makeelement(qn("w:pBdr"), {})
-    for side in sides:
-        el = bdr.makeelement(qn(f"w:{side}"), {
-            qn("w:val"): "single", qn("w:sz"): str(sz),
-            qn("w:space"): str(space), qn("w:color"): "000000"})
-        bdr.append(el)
+    bdr.append(bdr.makeelement(qn("w:top"), {
+        qn("w:val"): "single", qn("w:sz"): "6", qn("w:space"): "4", qn("w:color"): "000000"}))
     pPr.append(bdr)
 
 
@@ -69,17 +84,16 @@ def block(d, L, font, title_size, body_size, small_size, upper, second_title=Non
         p = para(d, WD_ALIGN_PARAGRAPH.CENTER, 0)
         run(p, str(i), font, body_size, italic=True, sup=True); run(p, " " + af, font, body_size, italic=True)
     para(d, after=0)
-    p = para(d)
+    p = box_table(d)                                   # the abstract body sits in the template's box
+    p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    p.paragraph_format.space_after = Pt(0)
     for i, (head, text) in enumerate(L["sections"]):
         run(p, ("" if i == 0 else " ") + head + ": ", font, body_size, bold=True); run(p, text, font, body_size)
-    # box around the abstract body; w:space pushes the line outside the text, as in the example
-    borders(p, ("top", "left", "bottom", "right"), space=6)
-    p.paragraph_format.space_before = Pt(8)
-    p.paragraph_format.space_after = Pt(10)
+    para(d, after=0)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
     run(p, L["kw_label"] + ": ", font, small_size, bold=True); run(p, ", ".join(L["keywords"]), font, small_size)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
-    borders(p, ("top",), sz=6, space=4)                     # rule above the corresponding-author line
+    rule_above(p)                                           # rule above the corresponding-author line
     if upper:                              # English page: "*Corresponding email: ..." as in the example
         run(p, "*Corresponding email: ", font, small_size, bold=True)
         run(p, A["email"], font, small_size)
