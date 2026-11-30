@@ -24,19 +24,19 @@
    ],
    [
     "Objective",
-    "To rank eleven reported Riceberry bran constituents by predicted binding to MGAM and HPA, together with the water solubility an inhibitor needs to act in the gut lumen."
+    "To rank eleven reported Riceberry bran constituents by predicted binding to MGAM and HPA, together with the water solubility an inhibitor needs to act."
    ],
    [
     "Methods",
-    "All work was computational; no laboratory experiment was performed. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico at pH 7.4, then docked with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 72 runs). Compounds were ranked by mean binding energy on MGAM, then by calculated logP."
+    "All work was computational. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico at pH 7.4, and the eleven compounds plus acarbose were docked with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 72 simulation runs). Compounds were ranked by mean binding energy on MGAM, with calculated logP as an additional criterion."
    ],
    [
     "Results",
-    "γ-Oryzanol esters bound most tightly (−8.87 to −10.52 kcal/mol) but had logP above 10. Next were cyanidin-3-O-glucoside and peonidin-3-O-glucoside (−7.64 to −8.09), which hydrogen-bonded the catalytic acids of both enzymes and were the only ones with logP below 0.7. Re-docked acarbose reproduced its crystal pose (RMSD 2.04–2.06 Å), validating the protocol."
+    "γ-Oryzanol esters were the tightest predicted binders (−8.87 to −10.52 kcal/mol) but had logP above 10. Next were cyanidin-3-O-glucoside and peonidin-3-O-glucoside (−7.64 to −8.09), which hydrogen-bonded the catalytic residues of both enzymes and were the only ones with logP below 0.7. Re-docked acarbose reproduced its crystal pose (RMSD 2.04–2.06 Å), supporting the reliability of the protocol."
    ],
    [
     "Conclusion",
-    "Both enzymes act in the gut lumen, so an inhibitor must dissolve there rather than be absorbed: the γ-oryzanol esters cannot, the anthocyanins can. Docking predicts binding, not potency."
+    "Both enzymes act in the gut lumen, so an inhibitor must dissolve there without requiring systemic absorption: the γ-oryzanol esters are limited by solubility, whereas the anthocyanins are the more promising candidates. Docking predicts binding, not potency."
    ],
    [
     "Application",
@@ -72,19 +72,19 @@
    ],
    [
     "วัตถุประสงค์",
-    "เพื่อจัดลำดับสารในรำข้าวไรซ์เบอร์รี่ 11 ชนิด ตามค่าการจับที่ทำนายได้กับ MGAM และ HPA ร่วมกับการละลายน้ำที่จำเป็นต่อการออกฤทธิ์ในลำไส้"
+    "เพื่อจัดลำดับสารในรำข้าวไรซ์เบอร์รี่ 11 ชนิด ตามค่าการจับที่ทำนายได้กับ MGAM และ HPA ร่วมกับการละลายน้ำที่จำเป็นต่อการออกฤทธิ์"
    ],
    [
     "วิธีการศึกษา",
-    "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด ไม่มีการทดลองในห้องปฏิบัติการ เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ที่ pH 7.4 แล้วทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 72 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM แล้วพิจารณาค่า logP"
+    "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ที่ pH 7.4 แล้ว docking สาร 11 ชนิดและ acarbose ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, รวม 72 การจำลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM และใช้ logP ประกอบ"
    ],
    [
     "ผลการศึกษา",
-    "เอสเทอร์ของ γ-oryzanol จับแน่นที่สุด (−8.87 ถึง −10.52 kcal/mol) แต่มี logP สูงกว่า 10 รองลงมาคือ cyanidin-3-O-glucoside และ peonidin-3-O-glucoside (−7.64 ถึง −8.09) ซึ่งเกิดพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของทั้งสองเอนไซม์ และเป็นกลุ่มเดียวที่มี logP ต่ำกว่า 0.7 การ re-docking acarbose ได้ตำแหน่งเดิม (RMSD 2.04–2.06 Å) ยืนยันวิธี"
+    "เอสเทอร์ของ γ-oryzanol จับแน่นที่สุดตามการทำนาย (−8.87 ถึง −10.52 kcal/mol) แต่มี logP สูงกว่า 10 รองลงมาคือ cyanidin-3-O-glucoside และ peonidin-3-O-glucoside (−7.64 ถึง −8.09) ซึ่งเกิดพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของทั้งสองเอนไซม์ และเป็นกลุ่มเดียวที่มี logP ต่ำกว่า 0.7 การ re-docking acarbose ได้ตำแหน่งเดิม (RMSD 2.04–2.06 Å) สนับสนุนความน่าเชื่อถือของวิธี"
    ],
    [
     "สรุปผล",
-    "เอนไซม์ทั้งสองออกฤทธิ์ในลำไส้ สารยับยั้งจึงต้องละลายน้ำ ไม่ต้องถูกดูดซึม เอสเทอร์ของ γ-oryzanol จึงใช้ไม่ได้ ส่วนแอนโทไซยานินใช้ได้ ทั้งนี้ docking บอกการจับ ไม่ใช่ความแรง"
+    "เอนไซม์ทั้งสองออกฤทธิ์ในลำไส้ สารยับยั้งจึงต้องละลายน้ำ โดยไม่จำเป็นต้องถูกดูดซึม เอสเทอร์ของ γ-oryzanol จึงมีข้อจำกัดด้านการละลาย ส่วนแอนโทไซยานินมีศักยภาพมากกว่า ทั้งนี้ docking ทำนายการจับ ไม่ใช่ความแรง"
    ],
    [
     "การนำไปประยุกต์ใช้",
