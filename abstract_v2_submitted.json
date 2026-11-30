@@ -1,0 +1,102 @@
+{
+  "file_name": "Puttitada_Pruetchayakul",
+  "email": "graciepiewppiew@gmail.com",
+  "corresponding_name": "Puttitada Pruetchayakul",
+  "poster_title": "In silico binding between Riceberry rice bran's constituents and carbohydrate-metabolizing enzymes",
+  "en": {
+    "title": "In silico binding between Riceberry rice bran's constituents and carbohydrate-metabolizing enzymes",
+    "kw_label": "Keywords",
+    "authors": [
+      {
+        "name": "Puttitada Pruetchayakul",
+        "aff": 1,
+        "presenter": true,
+        "corresponding": true
+      }
+    ],
+    "affiliations": [
+      "Bodindecha (Sing Singhaseni) School, Bangkok, Thailand"
+    ],
+    "sections": [
+      [
+        "Rationale",
+        "Inhibition of α-amylase and α-glucosidase is a common mechanism of blood-sugar-control drugs such as acarbose. Previous studies show that Riceberry rice bran extract can also inhibit these enzymes. However, it is unclear which bioactive compounds in the bran extract play a major role."
+      ],
+      [
+        "Objective",
+        "To rank eleven reported Riceberry bran constituents by predicted binding to human maltase-glucoamylase (MGAM) and pancreatic α-amylase (HPA), with the water solubility an inhibitor needs in the gut lumen."
+      ],
+      [
+        "Methods",
+        "All work was computational. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico: waters and ligands removed, missing atoms rebuilt, protonation set for pH 7.4. Compounds were docked into the acarbose site with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 72 runs), then ranked by mean binding energy on MGAM and by calculated logP."
+      ],
+      [
+        "Results",
+        "γ-Oryzanol esters ranked first (cycloartenyl ferulate −8.87 ± 0.12 kcal/mol on MGAM, −10.52 ± 0.09 on HPA) but were strongly lipophilic (logP > 10). The anthocyanins cyanidin-3-O-glucoside (−7.71 ± 0.02, −8.09 ± 0.02) and peonidin-3-O-glucoside came next, hydrogen-bonded the catalytic acids of both enzymes, and were the only high-ranking compounds with logP below 0.7. Re-docked acarbose reproduced its crystal pose (RMSD 2.04–2.06 Å), validating the protocol."
+      ],
+      [
+        "Conclusion",
+        "Both enzymes act inside the gut lumen, so an inhibitor must dissolve there rather than be absorbed: the γ-oryzanol esters cannot, the anthocyanins can. Docking predicts binding, not potency."
+      ],
+      [
+        "Application",
+        "The acidified aqueous, anthocyanin-rich fraction will be assayed for IC50 on both enzymes against acarbose."
+      ]
+    ],
+    "keywords": [
+      "Riceberry bran",
+      "anthocyanin",
+      "α-glucosidase",
+      "α-amylase",
+      "molecular docking"
+    ]
+  },
+  "th": {
+    "title": "การจับระดับโมเลกุลด้วยคอมพิวเตอร์ระหว่างสารในรำข้าวไรซ์เบอร์รี่กับเอนไซม์ที่ย่อยคาร์โบไฮเดรต",
+    "kw_label": "คำสำคัญ",
+    "authors": [
+      {
+        "name": "พุฒิธาดา พฤฒชยากุล",
+        "aff": 1,
+        "presenter": true,
+        "corresponding": true
+      }
+    ],
+    "affiliations": [
+      "โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี) กรุงเทพมหานคร ประเทศไทย"
+    ],
+    "sections": [
+      [
+        "หลักการและเหตุผล",
+        "การยับยั้งเอนไซม์แอลฟา-อะไมเลสและแอลฟา-กลูโคซิเดสเป็นกลไกของยาควบคุมระดับน้ำตาลในเลือด เช่น อะคาร์โบส มีรายงานก่อนหน้านี้ว่าสารสกัดจากรำข้าวไรซ์เบอร์รี่ยับยั้งเอนไซม์ทั้งสองชนิดได้เช่นกัน อย่างไรก็ตาม ยังไม่ทราบว่าสารออกฤทธิ์ชนิดใดในสารสกัดเป็นตัวออกฤทธิ์หลัก"
+      ],
+      [
+        "วัตถุประสงค์",
+        "เพื่อจัดลำดับสารในรำข้าวไรซ์เบอร์รี่ 11 ชนิด ตามค่าการจับที่ทำนายได้กับเอนไซม์ MGAM และ HPA ของมนุษย์ ร่วมกับการละลายน้ำซึ่งจำเป็นต่อการออกฤทธิ์ในลำไส้"
+      ],
+      [
+        "วิธีการศึกษา",
+        "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ในคอมพิวเตอร์ที่ pH 7.4 แล้วทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 72 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM และค่า logP"
+      ],
+      [
+        "ผลการศึกษา",
+        "เอสเทอร์ของแกมมา-โอริซานอลจับแน่นที่สุด (−8.87 ถึง −10.52 กิโลแคลอรีต่อโมล) แต่ logP สูงกว่า 10 รองลงมาคือแอนโทไซยานินสองชนิด ได้แก่ ไซยานิดิน-3-โอ-กลูโคไซด์ และพีโอนิดิน-3-โอ-กลูโคไซด์ (−7.64 ถึง −8.09) ซึ่งจับพันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยาของทั้งสองเอนไซม์ และเป็นกลุ่มเดียวในอันดับต้นที่ logP ต่ำกว่า 0.7 การ re-docking อะคาร์โบสได้ตำแหน่งเดิม (RMSD 2.04–2.06 อังสตรอม) ยืนยันวิธี"
+      ],
+      [
+        "สรุปผล",
+        "เอนไซม์ทั้งสองออกฤทธิ์ในลำไส้ สารยับยั้งจึงต้องละลายน้ำบริเวณนั้น ไม่ต้องถูกดูดซึม แกมมา-โอริซานอลจึงใช้ไม่ได้ ส่วนแอนโทไซยานินใช้ได้ ค่า docking บอกการจับ ไม่ใช่ความแรง"
+      ],
+      [
+        "การนำไปประยุกต์ใช้",
+        "ขั้นต่อไปคือหาค่า IC50 ของส่วนสกัดน้ำที่เป็นกรดกับเอนไซม์ทั้งสองเทียบกับอะคาร์โบส"
+      ]
+    ],
+    "keywords": [
+      "รำข้าวไรซ์เบอร์รี่",
+      "แอนโทไซยานิน",
+      "แอลฟา-กลูโคซิเดส",
+      "แอลฟา-อะไมเลส",
+      "การจำลองการจับโมเลกุล"
+    ]
+  }
+}
