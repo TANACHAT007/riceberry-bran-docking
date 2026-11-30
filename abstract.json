@@ -28,7 +28,7 @@
       ],
       [
         "Methods",
-        "All work was computational. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico: waters and ligands removed, missing atoms rebuilt, protonation set for pH 7.4. Compounds were docked into the acarbose site with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 78 runs), then ranked by mean binding energy on MGAM and by calculated logP."
+        "All work was computational. MGAM (PDB 2QMJ) and HPA (PDB 3BAJ) were prepared in silico: waters and ligands removed, missing atoms rebuilt, protonation set for pH 7.4. Compounds were docked into the acarbose site with AutoDock Vina 1.2.7 (exhaustiveness 16, three seeds, 72 runs), then ranked by mean binding energy on MGAM and by calculated logP."
       ],
       [
         "Results",
@@ -76,7 +76,7 @@
       ],
       [
         "วิธีการศึกษา",
-        "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ในคอมพิวเตอร์ที่ pH 7.4 แล้วทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 78 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM และค่า logP"
+        "เป็นการคำนวณด้วยคอมพิวเตอร์ทั้งหมด เตรียมโครงสร้าง MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ในคอมพิวเตอร์ที่ pH 7.4 แล้วทำ docking ด้วย AutoDock Vina 1.2.7 (exhaustiveness 16, 3 seed, 72 การทดลอง) จัดลำดับตามพลังงานการจับเฉลี่ยบน MGAM และค่า logP"
       ],
       [
         "ผลการศึกษา",

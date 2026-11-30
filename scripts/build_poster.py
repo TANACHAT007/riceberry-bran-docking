@@ -128,7 +128,7 @@ def main(url=""):
     steps = [("1  Targets", "Human MGAM (PDB 2QMJ, 1.9 Å) and pancreatic α-amylase (PDB 3BAJ, 2.1 Å), both crystallised with acarbose"),
              ("2  Protein prep", "PDBFixer: waters and ions removed, missing atoms and hydrogens added at pH 7.4; Meeko PDBQT"),
              ("3  Ligands", "12 structures from PubChem; RDKit ETKDG + MMFF94 optimisation; Meeko"),
-             ("4  Docking", "AutoDock Vina 1.2.7 in the acarbose site, exhaustiveness 16, 3 independent seeds (78 runs)"),
+             ("4  Docking", "AutoDock Vina 1.2.7 in the acarbose site, exhaustiveness 16, 3 independent seeds (72 runs) + 3 validation re-docks"),
              ("5  Analysis", "ΔΔG vs acarbose; contacts ≤ 4 Å and H-bonds ≤ 3.5 Å per residue; ligand efficiency; score–size regression; logP")]
     bw = (W - 4 * 0.7) / 5
     for i, (h, b) in enumerate(steps):
