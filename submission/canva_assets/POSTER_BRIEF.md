@@ -1,96 +1,49 @@
-# บรีฟทำโปสเตอร์ใน Canva (สำหรับ ChatGPT / ผู้ออกแบบ)
+# โปสเตอร์วิชาการใน Canva — ข้อมูลและขั้นตอน
 
-## เงื่อนไขที่ห้ามละเมิด
-1. **ขนาด 80 × 142 ซม. แนวตั้ง** (ตามเทมเพลตของผู้จัด) — ตั้งเป็น Custom size ใน Canva: width 80 cm, height 142 cm
-2. **แถบหัวและแถบท้ายของเทมเพลตทางการต้องคงไว้เหมือนเดิม** ดูไฟล์ `OFFICIAL_TEMPLATE_blank.png` คือเทมเพลตเปล่าของผู้จัด (โลโก้ INMU 50 ปี, ชื่องาน "Real World Impact in Food and Nutrition", วันที่ 11–12 February 2027, กล่องติดต่อด้านล่าง) — ห้ามลบ ห้ามย้าย ห้ามเปลี่ยนสี/โลโก้ ออกแบบได้เฉพาะ "พื้นที่เนื้อหา" ตรงกลาง
-3. **ห้ามแก้ตัวเลข ชื่อสาร ชื่อกรดอะมิโน รหัส PDB หรือข้อความข้อจำกัด** ทุกค่ามาจากการคำนวณจริง แก้แล้วอ้างอิงย้อนกลับไม่ได้
-4. **ห้ามตัดย่อหน้า "What this cannot tell you"** และห้ามเขียนในเชิงวิจารณ์งานวิจัยผู้อื่น (นี่คือการประกวดนวัตกรรม)
-5. **ห้ามเพิ่มการกล่าวอ้างสรรพคุณทางสุขภาพ** ทุกชนิด
-6. ข้อความเป็นภาษาอังกฤษทั้งแผ่น (ตามที่ผู้จัดกำหนดสำหรับโปสเตอร์) ใช้ฟอนต์ sans-serif อ่านง่าย เช่น Inter / Lato / Montserrat
-7. อ่านออกจากระยะ 1.5–2 เมตร: ชื่อเรื่อง ≥ 90 pt, หัวข้อหลัก ≥ 46 pt, เนื้อหา ≥ 24 pt, คำบรรยายรูป ≥ 19 pt (ขนาดจริงบนแผ่น 80 × 142 ซม.)
-8. ต้องมี QR code (`qr.png`) พร้อมข้อความ "Rotate the binding sites in 3D"
-9. รูปทุกรูปต้องมีคำบรรยาย Fig. 1 / Fig. 2 ตามข้อความด้านล่าง ห้ามสลับรูปกับคำบรรยาย
+## วิธีเร็วที่สุด: นำเข้าไฟล์ PowerPoint ที่ทำไว้แล้ว
+Canva เปิดไฟล์ .pptx แล้วแปลงเป็นงานออกแบบที่แก้ไขได้ทุกชิ้น พร้อมขนาดหน้าเดิม 80 × 142 ซม.
 
-## ไฟล์รูปในโฟลเดอร์นี้ (ใช้ไฟล์เหล่านี้ ห้ามสร้างกราฟใหม่เอง)
-- `OFFICIAL_TEMPLATE_blank.png` — เทมเพลตเปล่าของผู้จัด ใช้เป็นพื้นหลัง/อ้างอิงหัว-ท้าย
-- `selectivity.png` — **Fig. 1** แผนที่ ΔΔG เทียบอะคาร์โบสบนสองเอนไซม์ (รูปหลัก วางใหญ่)
-- `pose_MGAM_cyanidin_3_O_glucoside.png` + `pose_HPA_cyanidin_3_O_glucoside.png` — **Fig. 2** วางคู่กัน ซ้าย = α-glucosidase, ขวา = α-amylase
-- `affinity.png` — กราฟแท่งพลังงานการจับของทุกสาร (รูปเสริม ใส่ได้ถ้ามีที่)
-- `structures.png` — โครงสร้างโมเลกุล (ไม่จำเป็น ของเดิมตัดออกเพราะเล็กเกินไป ถ้าจะใส่ต้องใหญ่พอให้อ่านชื่อได้)
-- `qr.png` — QR ไปหน้าเว็บโมเดล 3D
+1. เข้า canva.com → ปุ่ม **สร้างดีไซน์** → **นำเข้าไฟล์** (Import file)
+2. เลือก `Poster_Puttitada_Pruetchayakul.pptx` (ไฟล์อยู่ในโฟลเดอร์นี้ ขนาด 2.2 MB)
+3. รอแปลงสักครู่ จะได้หน้าเดียวขนาด 80 × 142 ซม. แก้สี ฟอนต์ ตำแหน่งได้ตามต้องการ
+4. ส่งออกเป็น **PDF Print** ก่อนส่งโรงพิมพ์ (อย่าใช้ PNG เพราะตัวอักษรจะไม่คม)
 
-## โครงหน้าที่แนะนำ (ลำดับการอ่านต้องเป็น 1 → 2 → 3 ชัดเจน)
-หัวเทมเพลต → ชื่อเรื่อง → ผู้เขียน/สถาบัน → แถวบน: A BY-PRODUCT WORTH MINING | THE QUESTION → MATERIALS AND METHODS (5 ขั้นเรียงแนวนอน) → แถบ validation → RESULTS (Fig. 1 ใหญ่ซ้าย, Fig. 2 + ข้อความผลขวา) → FROM SCREEN TO PRODUCT (3 คอลัมน์ ①②③) → CONCLUSION → อ้างอิง + QR → ท้ายเทมเพลต
+ข้อควรระวังหลังนำเข้า: ตรวจว่าฟอนต์ไทย/อังกฤษไม่ถูกแทนที่ ตรวจว่าแถบหัวและท้ายของเทมเพลตผู้จัดยังอยู่ครบ
+และตรวจว่า QR ยังสแกนได้ (ชี้ไป https://tanachat007.github.io/riceberry-bran-docking/)
 
-## ข้อความทั้งหมด (คัดลอกไปใช้ตามตัวอักษร)
+## ถ้าจะจัดหน้าใหม่เองใน Canva
+ตั้ง Custom size **80 × 142 ซม.** แล้ววางเนื้อหาตามลำดับนี้ หัวและท้ายของเทมเพลตผู้จัดต้องคงไว้
+(ดูไฟล์ `OFFICIAL_TEMPLATE_blank.png` เป็นตัวเทียบ)
 
-### ชื่อเรื่อง
-DOCKING-BASED PRIORITISATION OF RICEBERRY BRAN CONSTITUENTS AGAINST HUMAN α-GLUCOSIDASE AND α-AMYLASE FOR BY-PRODUCT VALORISATION
+### ชื่อเรื่อง (ตามที่ผู้ประเมินแนะนำ และตรงกับบทคัดย่อฉบับแก้)
+IN SILICO BINDING BETWEEN RICEBERRY RICE BRAN'S CONSTITUENTS AND CARBOHYDRATE-METABOLIZING ENZYMES
 
-### ผู้เขียน
-Puttitada Pruetchayakul*
-Bodindecha (Sing Singhaseni) School, Bangkok, Thailand
+พุฒิธาดา พฤฒชยากุล · ครูที่ปรึกษา นางสาวหทัยทิพย์ อินทรโชติ · โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี) กรุงเทพมหานคร
 
-### A BY-PRODUCT WORTH MINING
-Starch becomes glucose via pancreatic α-amylase and intestinal α-glucosidase. Acarbose slows both, but is poorly tolerated (flatulence 74% vs 29% on placebo, US label).
+### บล็อกเนื้อหา
+1. **A BY-PRODUCT WORTH MINING** — การยับยั้ง α-amylase และ α-glucosidase เป็นกลไกของยาคุมน้ำตาล เช่น acarbose
+   ซึ่งชะลอการย่อยแป้งในลำไส้ แต่ทนยาก (ท้องอืด 74% เทียบ 29% ในกลุ่มยาหลอก) · รำไรซ์เบอร์รี่มีรายงานว่ายับยั้งได้
+   แต่ยังไม่ทราบว่าสารใดออกฤทธิ์หลัก
+2. **THE QUESTION** — สารชนิดใดเป็นตัวออกฤทธิ์ และทำงานในที่ที่เอนไซม์อยู่ได้หรือไม่
+3. **MATERIALS AND METHODS** 5 ขั้น — เป้าหมาย MGAM (PDB 2QMJ) / HPA (PDB 3BAJ) · เตรียมโครงสร้างในคอมพิวเตอร์ที่ pH 7.4 ·
+   ลิแกนด์จาก PubChem · AutoDock Vina 1.2.7 exhaustiveness 16, 3 seed, **72 การรัน** + re-dock ตรวจสอบ 3 รอบ · วิเคราะห์ ΔΔG, logP, ligand efficiency
+4. **RESULTS** — ใช้รูป `selectivity.png` เป็นรูปหลัก คู่กับ `pose_MGAM_*.png` และ `pose_HPA_*.png`
+   - แกมมา-โอริซานอลจับแน่นสุด −8.87 / −10.52 kcal/mol แต่ logP > 10
+   - **การละลายเป็นตัวตัดสิน** เอนไซม์ทำงานในช่องว่างลำไส้ สารยับยั้งต้องละลายตรงนั้น ไม่ต้องถูกดูดซึม (เหมือน acarbose)
+   - แอนโทไซยานิน −7.71 / −8.09 และ −7.64 / −8.09 จับกรดอะมิโนเร่งปฏิกิริยา และเป็นกลุ่มเดียวในอันดับต้นที่ logP < 0.7
+   - re-dock อะคาร์โบส RMSD 2.04–2.06 Å ยืนยันวิธี
+5. **FROM SCREEN TO PRODUCT** 3 กล่อง — เลือกส่วนสกัดน้ำที่เป็นกรด · ทดสอบ IC₅₀ สองเอนไซม์เทียบอะคาร์โบส · ต้นแบบเครื่องดื่มเจลลี่
+6. **CONCLUSION + ข้อจำกัด** — docking บอกการจับ ไม่ใช่ความแรง ความต่างต่ำกว่า ~1 kcal/mol อยู่ในช่วงคลาดเคลื่อน ยังไม่มีการทดลองจริง ไม่กล่าวอ้างสรรพคุณ
+7. **QR** `qr.png` + ข้อความ "Rotate the poses in 3D"
 
-Riceberry bran is a low-value by-product of Thai rice milling. Pigmented-rice anthocyanins are already known from in vitro work to inhibit both enzymes (Akkarachiyasit et al., 2010).
+### รูปในโฟลเดอร์นี้
+- `selectivity.png` แผนที่ ΔΔG สองเอนไซม์ (รูปหลัก) · `fingerprint.png` กรดอะมิโนที่สัมผัส · `efficiency_size.png` การจับต่ออะตอมและอิทธิพลของขนาด
+- `forecast.png` ค่าจากงานวิจัยทั่วโลกและเส้นคาดการณ์ · `occupancy.png` การซ้อนทับกับอะคาร์โบสจากผลึก · `affinity.png` กราฟแท่งทุกสาร
+- `pose_MGAM_*.png`, `pose_HPA_*.png` ภาพ 3 มิติของไซยานิดิน-3-โอ-กลูโคไซด์ในโพรงเอนไซม์
+- `bran.png`, `extraction.png`, `jelly_drink.png`, `value_chain.png` ภาพประกอบที่สร้างด้วย AI — **ต้องกำกับว่า "ภาพประกอบสร้างด้วย AI"** ทุกครั้งที่ใช้
 
-Bran carries many candidates at once, and a food ingredient must also dissolve where the enzymes are. These have never been compared on the human enzymes.
+### ขนาดตัวอักษรขั้นต่ำ (อ่านจากระยะ 1.5–2 เมตร)
+ชื่อเรื่อง ≥ 90 pt · หัวข้อหลัก ≥ 46 pt · เนื้อหา ≥ 24 pt · คำบรรยายรูป ≥ 19 pt
 
-### THE QUESTION
-Riceberry bran, a low-value by-product of Thai rice mills, carries anthocyanins, γ-oryzanol, vitamin E and phenolic acids.
-
-Which fraction should a food project extract and assay first? That is the question this screen answers.
-
-> 11 bran constituents ranked on both human enzymes, scoring predicted binding and solubility together
-
-### MATERIALS AND METHODS (5 ขั้น)
-**1 Targets** — Human MGAM (PDB 2QMJ, 1.9 Å) and pancreatic α-amylase (PDB 3BAJ, 2.1 Å), both crystallised with acarbose
-**2 Protein prep** — PDBFixer: waters and ions removed, missing atoms and hydrogens added at pH 7.4; Meeko PDBQT
-**3 Ligands** — 12 structures from PubChem; RDKit ETKDG + MMFF94 optimisation; Meeko
-**4 Docking** — AutoDock Vina 1.2.7 in the acarbose site, exhaustiveness 16, 3 independent seeds (78 runs)
-**5 Analysis** — ΔΔG vs acarbose on each enzyme; contact residues ≤ 4 Å, H-bonds ≤ 3.5 Å, logP, ligand efficiency
-
-แถบเน้น: Protocol validation: acarbose re-docked from a randomised start returned to its MGAM crystal pose in every run (RMSD 2.04–2.06 Å, n = 3).
-
-### RESULTS · RANKING THE BRAN
-**The tightest binder is not the usable one**
-γ-Oryzanol esters topped the ranking (cycloartenyl ferulate −8.87 / −10.52 kcal/mol), but with logP > 10 they will not dissolve in the gut lumen, and they sit in the bran's oil fraction.
-
-**Anthocyanins are the only soluble front-runners**
-Cyanidin-3-O-glucoside (−7.71 / −8.09) and peonidin-3-O-glucoside (−7.64 / −8.09) ranked next, hydrogen-bonded the catalytic acids Asp443/Asp542 and Asp197/Glu233, and were the only high-ranking compounds with logP < 0.7.
-
-คำบรรยายรูป:
-Fig. 1 Each constituent placed against acarbose on both enzymes (ΔΔG, mean of 3 seeds). Circles dissolve in water, squares do not. The shaded area marks where a usable food candidate would sit.
-Fig. 2 Cyanidin-3-O-glucoside (purple) in α-glucosidase (left) and α-amylase (right). Gold = catalytic residues, green = hydrogen-bond partners.
-
-### FROM SCREEN TO PRODUCT (3 คอลัมน์)
-**① Take this fraction**
-The acidified aqueous extract of fresh Riceberry bran — the anthocyanin-bearing fraction.
-Not whole bran, not the oil fraction: the γ-oryzanol that ranks highest sits in the oil and will not dissolve.
-Bran must be fresh; it turns rancid within weeks.
-
-**② Prove it on the bench**
-Two-enzyme IC₅₀, not one. Run α-glucosidase and α-amylase assays side by side against acarbose.
-Report a selectivity index (IC₅₀ amylase ÷ IC₅₀ glucosidase) so potency and selectivity are measured, not inferred.
-Quantify anthocyanin by pH-differential (520/700 nm) as cyanidin-3-glucoside equivalents.
-
-**③ Build it into food**
-Anthocyanins survive acid and short heat, not long baking. The prototype is a no-added-sugar jelly drink: pH 3.2–3.5, 80 °C for 1 min, hot-filled.
-Three extract levels (20/30/40%), 9-point hedonic test, n ≥ 30.
-Label claims stay factual: no health claim without FDA approval.
-
-### CONCLUSION
-Scoring binding together with solubility changes which molecule a food project should chase. The highest-scoring constituents of Riceberry bran, the γ-oryzanol esters, cannot dissolve where the enzymes work; the anthocyanins rank just below them and are the only front-runners that can.
-
-This turns a rice-mill by-product into one defined fraction to extract and one assay that would settle it, instead of a vague claim about rice bran being healthy.
-
-**What this cannot tell you.** Docking ranks predicted binding, not inhibitory potency or selectivity; differences below ~1 kcal/mol sit inside the scoring error. Prior in vitro work established that these anthocyanins do inhibit both enzymes, and the two-enzyme IC₅₀ comparison above is what would rank them. No health claim is made here.
-
-### อ้างอิงท้ายแผ่น (ตัวเล็ก)
-Structures PDB 2QMJ (Sim et al., J Mol Biol 2008) and 3BAJ (Maurus et al., Biochemistry 2008). Software AutoDock Vina 1.2.7 (Eberhardt et al., JCIM 2021); Meeko; RDKit; PDBFixer. Ligands from PubChem. Prior in vitro data Akkarachiyasit et al., Int J Mol Sci 2010;11:3387. Acarbose tolerability US prescribing information. All scripts and raw results via the QR link.
-
-*Corresponding author: Puttitada Pruetchayakul (graciepiewppiew@gmail.com)
-
-ข้างคิวอาร์โค้ด: Rotate the binding sites in 3D
+### ห้ามแก้
+ตัวเลขผลการคำนวณทุกค่า ชื่อสาร ชื่อกรดอะมิโน รหัส PDB และข้อความข้อจำกัด — ทุกค่ามาจากไฟล์ผลดิบในโครงงาน
