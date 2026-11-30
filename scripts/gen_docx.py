@@ -38,6 +38,19 @@ def para(d, align=WD_ALIGN_PARAGRAPH.JUSTIFY, after=6):
     return p
 
 
+
+def borders(p, sides, sz=6, space=8):
+    """Draw paragraph borders, as the official example does around the abstract body."""
+    pPr = p._p.get_or_add_pPr()
+    bdr = pPr.makeelement(qn("w:pBdr"), {})
+    for side in sides:
+        el = bdr.makeelement(qn(f"w:{side}"), {
+            qn("w:val"): "single", qn("w:sz"): str(sz),
+            qn("w:space"): str(space), qn("w:color"): "000000"})
+        bdr.append(el)
+    pPr.append(bdr)
+
+
 def block(d, L, font, title_size, body_size, small_size, upper, second_title=None):
     for _ in range(2):                          # spacers: space-before is ignored at the top of a page,
         sp = para(d, WD_ALIGN_PARAGRAPH.CENTER, 0)  # and the template's banner reaches 2.56 cm down the page
@@ -59,9 +72,11 @@ def block(d, L, font, title_size, body_size, small_size, upper, second_title=Non
     p = para(d)
     for i, (head, text) in enumerate(L["sections"]):
         run(p, ("" if i == 0 else " ") + head + ": ", font, body_size, bold=True); run(p, text, font, body_size)
+    borders(p, ("top", "left", "bottom", "right"))          # box around the abstract body
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
     run(p, L["kw_label"] + ": ", font, small_size, bold=True); run(p, ", ".join(L["keywords"]), font, small_size)
     p = para(d, WD_ALIGN_PARAGRAPH.LEFT, 2)
+    borders(p, ("top",), sz=6, space=4)                     # rule above the corresponding-author line
     if upper:                              # English page: "*Corresponding email: ..." as in the example
         run(p, "*Corresponding email: ", font, small_size, bold=True)
         run(p, A["email"], font, small_size)
