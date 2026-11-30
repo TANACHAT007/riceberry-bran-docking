@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<title>อินโฟกราฟิกเข้าใจง่าย</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap">
+<style>
+  @font-face { font-family: SarabunLocal; src: url("file:///Users/tanachat.s/Library/Fonts/Sarabun-Regular.ttf"); }
+  :root{--ink:#201634;--soft:#4f4568;--berry:#7a3fd1;--deep:#3a1878;--gold:#c98a00;--leaf:#12916a;--rose:#d93b72;--line:#e9e1f8}
+  *{margin:0;box-sizing:border-box}
+  body{width:1300px;background:#f7f3ff;font-family:"IBM Plex Sans Thai",SarabunLocal,sans-serif;color:var(--ink)}
+  .pad{padding:0 60px}
+  .hero{background:linear-gradient(135deg,#3a1878,#7a3fd1);padding:52px 60px 44px;color:#fff}
+  .kicker{font-size:19px;opacity:.9;margin-bottom:10px}
+  h1{font-size:52px;line-height:1.2;font-weight:700}
+  .lead{font-size:23px;line-height:1.55;margin-top:14px;max-width:46ch;opacity:.95}
+  .sec{margin-top:40px}
+  .step{display:grid;grid-template-columns:86px 1fr;gap:22px;align-items:start;margin-bottom:26px}
+  .dot{width:86px;height:86px;border-radius:26px;background:#fff;border:3px solid var(--berry);
+       display:grid;place-items:center;font-size:34px;font-weight:700;color:var(--berry)}
+  .step h2{font-size:30px;font-weight:700;margin-bottom:8px;line-height:1.3}
+  .step p{font-size:22px;line-height:1.62;color:var(--soft)}
+  .step b{color:var(--deep)}
+  .panel{background:#fff;border:2px solid var(--line);border-radius:22px;padding:26px 30px;margin-top:16px}
+  .big{font-size:27px;line-height:1.5;font-weight:600}
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+  .one{border-radius:20px;padding:22px 24px}
+  .one.bad{background:#fff6ea;border:2px solid #f1d7a9}
+  .one.good{background:#eefaf4;border:2px solid #b7e6d1}
+  .one h3{font-size:25px;margin-bottom:8px}
+  .one.bad h3{color:var(--gold)} .one.good h3{color:var(--leaf)}
+  .one p{font-size:20px;line-height:1.55;color:var(--soft)}
+  .tick{font-size:21px;font-weight:700;margin-top:10px}
+  .tick.no{color:var(--rose)} .tick.yes{color:var(--leaf)}
+  table{width:100%;border-collapse:separate;border-spacing:0 10px;font-size:21px}
+  td{background:#fff;padding:16px 18px;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+  td:first-child{border-left:2px solid var(--line);border-radius:16px 0 0 16px}
+  td:last-child{border-right:2px solid var(--line);border-radius:0 16px 16px 0;text-align:center;white-space:nowrap}
+  tr.win td{background:#f7f0ff;border-color:#d9c6f5}
+  .mark{font-size:25px;font-weight:700}
+  .yes{color:var(--leaf)} .no{color:var(--rose)}
+  .imgrow{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+  .imgrow figure{background:#fff;border:2px solid var(--line);border-radius:20px;overflow:hidden}
+  .imgrow img{width:100%;height:200px;object-fit:cover;display:block}
+  .imgrow figcaption{padding:14px 18px;font-size:19px;line-height:1.5;color:var(--soft)}
+  .foot{margin-top:46px;background:#241444;color:#dcd3f2;padding:30px 60px;display:grid;
+        grid-template-columns:130px 1fr;gap:26px;align-items:center}
+  .foot img{width:130px;height:130px;background:#fff;border-radius:14px;padding:8px}
+  .foot .t{color:#fff;font-size:23px;font-weight:600;margin-bottom:8px}
+  .foot p{font-size:18px;line-height:1.6}
+</style>
+
+<div class="hero">
+  <div class="kicker">โครงงานวิทยาศาสตร์ · พุฒิธาดา พฤฒชยากุล · โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี)</div>
+  <h1>หาสารใน “รำข้าว” ที่ช่วยชะลอ<br>การย่อยแป้ง และกินได้จริง</h1>
+  <div class="lead">เล่าแบบไม่ต้องมีพื้นวิทยาศาสตร์ — ว่าเราถามอะไร ทำอย่างไร และได้คำตอบว่าอะไร</div>
+</div>
+
+<div class="pad sec">
+
+  <div class="step">
+    <div class="dot">1</div>
+    <div>
+      <h2>แป้งที่เรากิน กลายเป็นน้ำตาลด้วย “กรรไกร” 2 ชนิด</h2>
+      <p>ข้าวและแป้งคือสายยาวของน้ำตาลต่อกันเป็นสร้อย ร่างกายกินทั้งสายไม่ได้
+        ต้องใช้เอนไซม์ 2 ตัวช่วย<b>ตัด</b>ให้เป็นเม็ดเดี่ยวก่อน แล้วน้ำตาลจึงเข้าสู่เลือด
+        ถ้าตัดเร็ว น้ำตาลในเลือดก็พุ่งเร็ว</p>
+      <svg viewBox="0 0 1100 150" style="width:100%;height:150px;margin-top:10px">
+        <rect width="1100" height="150" rx="18" fill="#fff" stroke="#e9e1f8" stroke-width="2"/>
+        <g fill="#c7a5f0">
+          <circle cx="70" cy="75" r="19"/><circle cx="112" cy="75" r="19"/><circle cx="154" cy="75" r="19"/>
+          <circle cx="196" cy="75" r="19"/><circle cx="238" cy="75" r="19"/><circle cx="280" cy="75" r="19"/>
+        </g>
+        <text x="70" y="128" font-size="19" fill="#4f4568">แป้ง = สร้อยน้ำตาล</text>
+        <path d="M330 75 h80" stroke="#7a3fd1" stroke-width="4" marker-end="url(#a)"/>
+        <defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+          <path d="M0,0 L10,4 L0,8 z" fill="#7a3fd1"/></marker></defs>
+        <text x="330" y="52" font-size="19" fill="#3a1878" font-weight="600">กรรไกรตัวที่ 1</text>
+        <text x="330" y="128" font-size="17" fill="#7a7294">แอลฟา-อะไมเลส</text>
+        <g fill="#b78ef0"><circle cx="470" cy="75" r="19"/><circle cx="512" cy="75" r="19"/>
+          <circle cx="580" cy="75" r="19"/><circle cx="622" cy="75" r="19"/></g>
+        <path d="M680 75 h80" stroke="#7a3fd1" stroke-width="4" marker-end="url(#a)"/>
+        <text x="680" y="52" font-size="19" fill="#3a1878" font-weight="600">กรรไกรตัวที่ 2</text>
+        <text x="680" y="128" font-size="17" fill="#7a7294">แอลฟา-กลูโคซิเดส</text>
+        <g fill="#7a3fd1"><circle cx="820" cy="75" r="19"/><circle cx="876" cy="75" r="19"/>
+          <circle cx="932" cy="75" r="19"/><circle cx="988" cy="75" r="19"/></g>
+        <text x="820" y="128" font-size="19" fill="#4f4568">น้ำตาลเม็ดเดี่ยว เข้าสู่เลือด</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">2</div>
+    <div>
+      <h2>ยาที่มีอยู่ทำให้กรรไกรช้าลงได้ แต่มีผลข้างเคียง</h2>
+      <p>ยา <b>อะคาร์โบส</b> ใช้วิธีขวางกรรไกรทั้งสองตัว น้ำตาลจึงค่อย ๆ ขึ้น
+        แต่มันขวาง<b>กรรไกรตัวแรกแรงเกินไป</b> แป้งที่ไม่ถูกตัดเลยตกไปถึงลำไส้ใหญ่
+        แล้วแบคทีเรียย่อยจนเกิดแก๊ส</p>
+      <div class="panel big">ผู้ใช้ยาท้องอืด <span style="color:#d93b72">74%</span>
+        เทียบกับกลุ่มที่ไม่ได้ยาจริง <span style="color:#12916a">29%</span>
+        <span style="font-size:19px;color:#7a7294;font-weight:400">(จากเอกสารกำกับยาของสหรัฐฯ)</span><br>
+        <span style="font-size:21px;font-weight:500">เป้าหมายของเราจึงเป็น “ขวางกรรไกรตัวที่ 2 ให้ดี แต่ปล่อยตัวที่ 1 ไว้บ้าง”</span></div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">3</div>
+    <div>
+      <h2>ของที่เราจะใช้ คือรำข้าวที่โรงสีทิ้ง</h2>
+      <p>เวลาสีข้าว ชั้นนอกของเมล็ดจะถูกขัดออกเรียกว่า <b>รำข้าว</b> ส่วนใหญ่ขายเป็นอาหารสัตว์ราคาถูก
+        แต่รำของข้าวไรซ์เบอร์รี่กลับเก็บสารดี ๆ ไว้มากที่สุด ทั้งสารสีม่วง น้ำมันรำข้าว และวิตามินอี</p>
+      <div class="imgrow">
+        <figure><img src="ai_bran.jpg" alt=""><figcaption>รำข้าวไรซ์เบอร์รี่ — ของเหลือราคาถูกที่เต็มไปด้วยสารออกฤทธิ์</figcaption></figure>
+        <figure><img src="ai_extraction.jpg" alt=""><figcaption>นำไปแช่น้ำที่เป็นกรดแล้วกรอง จะได้น้ำสกัดสีม่วงเข้ม</figcaption></figure>
+        <figure><img src="ai_jelly.jpg" alt="" style="object-fit:contain;background:#fdf7fb"><figcaption>เป้าหมายปลายทาง คือเครื่องดื่มที่กินได้จริง</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">4</div>
+    <div>
+      <h2>แต่ในรำมีสารหลายสิบชนิด จะทดลองตัวไหนก่อนดี</h2>
+      <p>การทดลองในห้องแล็บใช้เงินและเวลามาก ถ้าสุ่มทดลองทีละตัวอาจเสียเวลาเป็นปี
+        เราจึงใช้<b>คอมพิวเตอร์ทดลองก่อน</b> โดยจำลองว่าสารแต่ละตัว<b>เข้าไปสวมในช่องของเอนไซม์</b>ได้พอดีแค่ไหน
+        เหมือนลองกุญแจหลาย ๆ ดอกกับแม่กุญแจเดียวกัน</p>
+      <div class="panel">
+        <div class="big">ลองทั้งหมด <b>11 สาร</b> × เอนไซม์ <b>2 ชนิด</b> × ทำซ้ำ <b>3 รอบ</b> = <b>72 ครั้ง</b></div>
+        <p style="font-size:20px;color:#4f4568;margin-top:10px">และทดสอบความแม่นของวิธีด้วยการเอายาอะคาร์โบสออกจากภาพถ่ายโครงสร้างจริง
+          แล้วให้คอมพิวเตอร์หาตำแหน่งเดิมให้เจอ — ซึ่งมันหาเจอทั้ง 3 ครั้ง</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">5</div>
+    <div>
+      <h2>ผลที่ได้ และจุดพลิกของงาน</h2>
+      <p>สารที่<b>สวมเข้าช่องได้แน่นที่สุด</b> คือกลุ่มน้ำมันรำข้าว (แกมมา-โอริซานอล)
+        แต่พอดูอีกข้อหนึ่ง กลับพบว่ามัน<b>ไม่ละลายน้ำ</b> จึงเอาไปทำเครื่องดื่มไม่ได้</p>
+      <table>
+        <tr><td style="width:46%">น้ำมันรำข้าว (แกมมา-โอริซานอล)</td>
+            <td style="width:27%">จับแน่นที่สุด <span class="mark yes">✓</span></td>
+            <td>ละลายน้ำ <span class="mark no">✗</span></td></tr>
+        <tr><td>วิตามินอีในรำ</td><td>จับได้ดี <span class="mark yes">✓</span></td>
+            <td>ละลายน้ำ <span class="mark no">✗</span></td></tr>
+        <tr class="win"><td><b>สารสีม่วง (แอนโทไซยานิน)</b></td>
+            <td>จับได้ดีรองลงมา <span class="mark yes">✓</span></td>
+            <td>ละลายน้ำ <span class="mark yes">✓</span></td></tr>
+        <tr><td>กรดฟีนอลิกตัวเล็ก ๆ</td><td>จับได้อ่อน <span class="mark no">✗</span></td>
+            <td>ละลายน้ำ <span class="mark yes">✓</span></td></tr>
+      </table>
+      <div class="panel big" style="border-color:#d9c6f5;background:#faf6ff">
+        คำตอบของงานนี้คือ <b>สารสีม่วงในรำข้าว</b> — เพราะเป็นกลุ่มเดียวที่ทั้งจับเอนไซม์ได้ดี และละลายน้ำได้
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">6</div>
+    <div>
+      <h2>ทำไม “ละลายน้ำ” ถึงสำคัญกว่า “จับแน่น”</h2>
+      <div class="cmp">
+        <div class="one bad"><h3>ถ้าไม่ละลายน้ำ</h3>
+          <p>สารจะลอยอยู่ในส่วนน้ำมัน ไม่กระจายไปถึงที่ที่เอนไซม์ทำงาน เหมือนหยดน้ำมันในแก้วน้ำที่แยกชั้น</p>
+          <div class="tick no">→ จับเก่งแค่ไหนก็ไม่ได้ใช้</div></div>
+        <div class="one good"><h3>ถ้าละลายน้ำ</h3>
+          <p>สารกระจายอยู่ในของเหลวในลำไส้ ซึ่งเป็นที่ที่เอนไซม์ทำงานพอดี และ<b>ไม่ต้องถูกดูดซึมเข้าเลือดด้วยซ้ำ</b>
+            ยาอะคาร์โบสเองก็เกือบไม่ถูกดูดซึมแต่ยังได้ผล</p>
+          <div class="tick yes">→ ออกฤทธิ์ตรงจุดได้จริง</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot">7</div>
+    <div>
+      <h2>สิ่งที่ยังไม่ได้ทำ และจะทำต่อ</h2>
+      <p>งานนี้เป็นการ<b>ทำนายด้วยคอมพิวเตอร์</b> ยังไม่ได้พิสูจน์ในหลอดทดลอง
+        ขั้นต่อไปคือสกัดสารสีม่วงจากรำจริง แล้ววัดว่าใช้ความเข้มข้นเท่าไรจึงชะลอเอนไซม์ได้ครึ่งหนึ่ง
+        เทียบกับยาอะคาร์โบส ก่อนจะพัฒนาเป็นเครื่องดื่มเจลลี่ไม่เติมน้ำตาล</p>
+    </div>
+  </div>
+</div>
+
+<div class="foot">
+  <img src="qr.png" alt="">
+  <div>
+    <div class="t">สแกนดูโมเดล 3 มิติ และข้อมูลทั้งหมดได้ที่ tanachat007.github.io/riceberry-bran-docking</div>
+    <p>ข้อจำกัด: ผลทั้งหมดมาจากการจำลองด้วยคอมพิวเตอร์ ไม่ใช่การทดลองในหลอดทดลอง จึงยังบอกไม่ได้ว่ายับยั้งได้แรงเท่าใด
+      และไม่มีการกล่าวอ้างสรรพคุณทางสุขภาพ · ภาพรำข้าว ภาพการสกัด และภาพเครื่องดื่ม เป็นภาพประกอบที่สร้างด้วย AI</p>
+  </div>
+</div>
+</html>
