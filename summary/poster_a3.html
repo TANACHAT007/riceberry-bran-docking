@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<title>Riceberry summary poster A3</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<style>
+  @font-face { font-family: SarabunLocal; src: url("file:///Users/tanachat.s/Library/Fonts/Sarabun-Regular.ttf"); }
+  :root{
+    --ink:#1b1230; --soft:#4b4263; --muted:#7a7294; --line:#e9e2f7;
+    --berry:#7a3fd1; --deep:#39176f; --gold:#c98a00; --leaf:#12916a; --rose:#d93b72;
+    --bg:#f7f3ff; --card:#fff;
+  }
+  *{margin:0;box-sizing:border-box}
+  body{width:1754px;background:var(--bg);font-family:"IBM Plex Sans Thai",SarabunLocal,sans-serif;color:var(--ink);font-size:18px}
+  .display{font-family:"Bricolage Grotesque","IBM Plex Sans Thai",sans-serif;letter-spacing:-.02em}
+  .wrap{padding:0 64px 52px}
+
+  /* hero */
+  .hero{position:relative;height:500px;overflow:hidden}
+  .hero>img{width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(28,10,55,.95) 0%,rgba(45,16,92,.88) 48%,rgba(70,28,130,.3) 100%)}
+  .hero .in{position:absolute;inset:0;z-index:2;padding:52px 64px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+  .chip{align-self:flex-start;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);color:#fff;
+        border-radius:999px;padding:8px 20px;font-size:17px;font-weight:500}
+  h1{color:#fff;font-size:47px;font-weight:700;line-height:1.22}
+  h1 span{display:block;white-space:nowrap} h1 em{font-style:normal;color:#dcc2ff}
+  .en{color:#cfc0ea;font-size:20px;line-height:1.45;max-width:78ch}
+  .by{color:#fff;opacity:.93;font-size:18px}
+
+  /* claim */
+  .claim{margin-top:-52px;position:relative;z-index:3;background:var(--card);border-radius:24px;
+         box-shadow:0 20px 50px rgba(45,18,95,.17);padding:30px 36px;display:grid;grid-template-columns:44% 1fr;gap:30px;align-items:center}
+  .claim .big{font-size:34px;font-weight:700;line-height:1.3}
+  .claim .big u{text-decoration:none;color:var(--berry)}
+  .claim .side{font-size:20px;line-height:1.62;color:var(--soft);border-left:4px solid var(--line);padding-left:24px}
+
+  h2{font-size:28px;font-weight:700;margin:38px 0 16px;display:flex;align-items:baseline;gap:13px}
+  h2 .no{font-family:"Bricolage Grotesque",sans-serif;font-size:19px;color:#fff;background:var(--berry);
+         border-radius:9px;padding:3px 11px;font-weight:800}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:0 5px 16px rgba(60,30,110,.05)}
+  .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .g2{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch}
+  .card h3{font-size:21px;font-weight:700;margin-bottom:9px;color:var(--deep)}
+  .card p{font-size:18px;line-height:1.6;color:var(--soft)}
+  .card p + p{margin-top:9px}
+  b{color:var(--berry)}
+  .thumb{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:14px}
+
+  /* method chips */
+  .mrow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}
+  .m{background:#f8f4ff;border:1px solid var(--line);border-radius:13px;padding:13px 14px}
+  .m .k{font-size:14.5px;font-weight:700;color:var(--berry);margin-bottom:4px}
+  .m .v{font-size:15.5px;line-height:1.45;color:var(--soft)}
+
+  /* ranking */
+  .row{display:grid;grid-template-columns:330px 1fr 92px;align-items:center;gap:16px;padding:11px 12px;border-radius:12px}
+  .row.hl{background:#f8f2ff}
+  .nm{font-size:18.5px;line-height:1.45}
+  .nm .sub{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+  .pill{font-size:13.5px;font-weight:600;border-radius:999px;padding:3px 10px;margin-left:8px}
+  .ok{background:#e0f8ef;color:#0f7d52} .no2{background:#fdf0d9;color:#9a6b00}
+  .track{height:17px;background:#f1ecfa;border-radius:9px;overflow:hidden}
+  .fill{height:100%;border-radius:9px;background:linear-gradient(90deg,#9a6ae0,#7a3fd1)}
+  .fill.gold{background:linear-gradient(90deg,#f1c55e,#c98a00)}
+  .fill.leaf{background:linear-gradient(90deg,#57c79b,#12916a)}
+  .fill.rose{background:linear-gradient(90deg,#f27aa4,#d93b72)}
+  .val{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:20px;text-align:right}
+  .note{font-size:15.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+
+  figure{margin:0}
+  figure img{width:100%;border-radius:12px;background:#fff}
+  figcaption{font-size:15.5px;color:var(--muted);line-height:1.55;margin-top:9px}
+  .poses{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+  .steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .steps3 .card{display:flex;flex-direction:column}
+  .badge{font-size:14.5px;font-weight:700;color:#fff;background:var(--deep);border-radius:999px;
+         padding:4px 13px;align-self:flex-start;margin-bottom:12px}
+
+  .nums{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:22px}
+  .num{background:linear-gradient(170deg,#fff,#f8f3ff);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .num .v{font-family:"Bricolage Grotesque",sans-serif;font-size:32px;font-weight:800;color:var(--deep);line-height:1.08}
+  .num .l{font-size:15.5px;line-height:1.5;color:var(--soft);margin-top:7px}
+
+  .foot{margin-top:30px;background:#26144b;border-radius:20px;padding:26px 30px;display:grid;
+        grid-template-columns:120px 1fr;gap:26px;align-items:center;color:#d7cdf0}
+  .foot img{width:120px;height:120px;border-radius:12px;background:#fff;padding:7px}
+  .foot .t{color:#fff;font-size:20px;font-weight:600;margin-bottom:7px}
+  .foot p{font-size:16px;line-height:1.6}
+  .foot .w{color:#ffb3cb;font-weight:600}
+</style>
+
+<div class="hero">
+  <img src="ai_bran.jpg" alt="">
+  <div class="in">
+    <span class="chip">ประชุมวิชาการครบรอบ 50 ปี สถาบันโภชนาการ มหาวิทยาลัยมหิดล · 11–12 กุมภาพันธ์ 2570 · นำเสนอแบบโปสเตอร์</span>
+    <h1 class="display"><span>การจับระดับโมเลกุลด้วยคอมพิวเตอร์</span><span>ระหว่างสารใน<em>รำข้าวไรซ์เบอร์รี่</em></span><span>กับเอนไซม์ที่ย่อยคาร์โบไฮเดรต</span></h1>
+    <div class="en">In silico binding between Riceberry rice bran's constituents and carbohydrate-metabolizing enzymes</div>
+    <div class="by">พุฒิธาดา พฤฒชยากุล · ครูที่ปรึกษา นางสาวหทัยทิพย์ อินทรโชติ · โรงเรียนบดินทรเดชา (สิงห์ สิงหเสนี) กรุงเทพมหานคร</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="claim">
+    <div class="big display">สารที่จับเอนไซม์ได้<u>แน่นที่สุด</u><br>ไม่ใช่สารที่เอาไปทำอาหารได้</div>
+    <div class="side">แกมมา-โอริซานอลจับแน่นที่สุด แต่ไม่ละลายน้ำจึงใช้ในเครื่องดื่มไม่ได้
+      ส่วน<b>แอนโทไซยานิน</b>จับได้ดีรองลงมาและละลายน้ำ จึงเป็นสารที่ควรนำไปทดสอบในหลอดทดลองก่อน
+      งานนี้จึงเปลี่ยนรำข้าวที่เคยเป็นของเหลือ ให้เป็นวัตถุดิบที่มีข้อมูลรองรับ</div>
+  </div>
+
+  <h2><span class="no">1</span> ที่มาและคำถามของงาน</h2>
+  <div class="g3">
+    <div class="card"><h3>แป้ง → น้ำตาล</h3>
+      <p>อาหารไทยมีแป้งเป็นหลัก เอนไซม์ <b>α-amylase</b> จากตับอ่อน และ <b>α-glucosidase</b> ที่ผนังลำไส้
+        ย่อยแป้งเป็นน้ำตาลกลูโคสเข้าสู่กระแสเลือดอย่างรวดเร็ว</p>
+      <p>การชะลอเอนไซม์ทั้งสองจึงเป็น<b>กลไกของยาคุมน้ำตาล</b> เช่น อะคาร์โบส ซึ่งช่วยลดระดับน้ำตาลหลังมื้ออาหาร</p></div>
+    <div class="card"><h3>รำข้าวที่ถูกทิ้ง</h3>
+      <img class="thumb" src="ai_value_chain.jpg" alt="">
+      <p>รำไรซ์เบอร์รี่เป็นของเหลือจากการสีข้าวที่ขายได้ราคาต่ำ แต่มีทั้งแอนโทไซยานิน แกมมา-โอริซานอล วิตามินอี และกรดฟีนอลิก</p></div>
+    <div class="card"><h3>คำถาม</h3>
+      <p>มีรายงานว่าสารสกัดรำข้าวสียับยั้งเอนไซม์ทั้งสองได้ แต่<b>ยังไม่ทราบว่าสารชนิดใดเป็นตัวออกฤทธิ์หลัก</b>
+        และยังไม่เคยมีใครเทียบสารเหล่านี้ด้วยกันเองบนเอนไซม์ของมนุษย์</p>
+      <p>การรู้คำตอบก่อนลงมือทำแล็บ ช่วยประหยัดเวลา สารเคมี และงบประมาณ</p></div>
+  </div>
+
+  <h2><span class="no">2</span> วิธีการศึกษา — การคำนวณทั้งหมด ไม่มีการทดลองในห้องปฏิบัติการ</h2>
+  <div class="card">
+    <p>นำโครงสร้างเอนไซม์จริงจากฐานข้อมูลผลึกโปรตีนมาเตรียมในคอมพิวเตอร์ แล้วจำลองว่าสารแต่ละชนิดเข้าไปจับที่ตำแหน่งเดียวกับยาอะคาร์โบสได้ดีเพียงใด</p>
+    <div class="mrow">
+      <div class="m"><div class="k">เอนไซม์เป้าหมาย</div><div class="v">MGAM (PDB 2QMJ) และ HPA (PDB 3BAJ) ของมนุษย์</div></div>
+      <div class="m"><div class="k">การเตรียม</div><div class="v">ลบน้ำและลิแกนด์ เติมอะตอมที่ขาด กำหนดสถานะโปรตอนที่ pH 7.4</div></div>
+      <div class="m"><div class="k">สารที่ทดสอบ</div><div class="v">11 ชนิดในรำ + ยาอะคาร์โบส จาก PubChem</div></div>
+      <div class="m"><div class="k">การจำลอง</div><div class="v">AutoDock Vina 1.2.7 · exhaustiveness 16 · 3 รอบ · รวม 72 การรัน</div></div>
+      <div class="m"><div class="k">เกณฑ์จัดอันดับ</div><div class="v">พลังงานการจับเฉลี่ยบน MGAM แล้วจึงดูค่า logP</div></div>
+    </div>
+  </div>
+
+  <h2><span class="no">3</span> ผลการศึกษา</h2>
+  <div class="g2">
+    <div class="card">
+      <div class="row"><div class="nm">ไซโคลอาร์ทีนิลเฟรูเลต <span class="pill no2">ไม่ละลายน้ำ</span><span class="sub">แกมมา-โอริซานอล</span></div>
+        <div class="track"><div class="fill gold" style="width:100%"></div></div><div class="val">−8.87</div></div>
+      <div class="row"><div class="nm">24-เมทิลีนไซโคลอาร์ทานิลเฟรูเลต <span class="pill no2">ไม่ละลายน้ำ</span><span class="sub">แกมมา-โอริซานอล</span></div>
+        <div class="track"><div class="fill gold" style="width:94%"></div></div><div class="val">−8.53</div></div>
+      <div class="row"><div class="nm">แกมมา-โทโคไตรอีนอล <span class="pill no2">ไม่ละลายน้ำ</span><span class="sub">วิตามินอี</span></div>
+        <div class="track"><div class="fill leaf" style="width:85%"></div></div><div class="val">−7.87</div></div>
+      <div class="row hl"><div class="nm">ไซยานิดิน-3-โอ-กลูโคไซด์ <span class="pill ok">ละลายน้ำ</span><span class="sub">แอนโทไซยานิน — สีม่วงของข้าว</span></div>
+        <div class="track"><div class="fill" style="width:82%"></div></div><div class="val">−7.71</div></div>
+      <div class="row hl"><div class="nm">พีโอนิดิน-3-โอ-กลูโคไซด์ <span class="pill ok">ละลายน้ำ</span><span class="sub">แอนโทไซยานิน</span></div>
+        <div class="track"><div class="fill" style="width:81%"></div></div><div class="val">−7.64</div></div>
+      <div class="row"><div class="nm">อะคาร์โบส<span class="sub">ยาอ้างอิงที่ใช้รักษาเบาหวาน</span></div>
+        <div class="track"><div class="fill rose" style="width:58%"></div></div><div class="val">−6.06</div></div>
+      <div class="note">หน่วย kcal/mol · ค่าเฉลี่ยจาก 3 รอบที่ใช้ค่าเริ่มต้นต่างกัน · อะคาร์โบสที่ใช้รูปร่างจากผลึกได้ −7.81 ·
+        ความต่างต่ำกว่า 1 kcal/mol อยู่ในช่วงความคลาดเคลื่อนของวิธี</div>
+    </div>
+    <figure class="card"><img src="selectivity.png" alt="">
+      <figcaption><b>แผนที่การเลือกจับ</b> แกนนอนคือการจับ α-glucosidase (ยิ่งซ้ายยิ่งแน่น) แกนตั้งคือ α-amylase (ยิ่งบนยิ่งอ่อน)
+        วงกลมคือสารที่ละลายน้ำ สี่เหลี่ยมคือไม่ละลาย พื้นที่แรเงาคือโซนที่ส่วนผสมอาหารควรอยู่ — มีเพียงแอนโทไซยานินที่เข้าเกณฑ์</figcaption></figure>
+  </div>
+
+  <div class="g2" style="margin-top:20px">
+    <div class="card">
+      <h3>จับตรงไหนของเอนไซม์</h3>
+      <div class="poses">
+        <figure><img src="pose_MGAM.png" alt=""><figcaption>α-glucosidase (MGAM)</figcaption></figure>
+        <figure><img src="pose_HPA.png" alt=""><figcaption>α-amylase (HPA)</figcaption></figure>
+      </div>
+      <p style="margin-top:12px">ไซยานิดิน-3-โอ-กลูโคไซด์ (สีม่วง) เข้าไปอยู่ในโพรงเดียวกับยาอะคาร์โบส และสร้าง<b>พันธะไฮโดรเจนกับกรดอะมิโนเร่งปฏิกิริยา</b>
+        Asp443/Asp542 ของ α-glucosidase และ Asp197/Glu233 ของ α-amylase (สีทองคือกรดอะมิโนเร่งปฏิกิริยา)</p>
+    </div>
+    <div class="card">
+      <h3>ทำไมการละลายน้ำสำคัญกว่าแรงจับ</h3>
+      <svg viewBox="0 0 560 150" style="width:100%;height:150px">
+        <rect width="560" height="150" rx="14" fill="#faf7ff"/>
+        <path d="M28 104 C120 60, 190 146, 285 104 S470 62, 532 104" stroke="#edc0ce" stroke-width="30" fill="none" stroke-linecap="round"/>
+        <path d="M28 104 C120 60, 190 146, 285 104 S470 62, 532 104" stroke="#fdf3f7" stroke-width="16" fill="none" stroke-linecap="round"/>
+        <text x="28" y="30" font-size="16" fill="#7a7294">ภายในลำไส้ — บริเวณที่เอนไซม์ทำงาน</text>
+        <circle cx="160" cy="84" r="14" fill="#7a3fd1"/>
+        <text x="160" y="60" font-size="14.5" fill="#39176f" text-anchor="middle">แอนโทไซยานิน ละลาย ✓</text>
+        <rect x="258" y="70" width="56" height="34" rx="10" fill="#fff" stroke="#c9b6ea" stroke-width="2"/>
+        <text x="286" y="92" font-size="14" fill="#39176f" text-anchor="middle">เอนไซม์</text>
+        <circle cx="408" cy="92" r="14" fill="#c98a00"/>
+        <text x="420" y="138" font-size="14.5" fill="#9a6b00" text-anchor="middle">แกมมา-โอริซานอล ไม่ละลาย ✕</text>
+      </svg>
+      <p>เอนไซม์ทั้งสองทำงาน<b>ในช่องว่างของลำไส้</b> สารยับยั้งจึงต้องละลายอยู่ตรงนั้น และ<b>ไม่จำเป็นต้องถูกดูดซึมเข้ากระแสเลือด</b>
+        เหมือนอะคาร์โบสที่แทบไม่ถูกดูดซึมแต่ยังออกฤทธิ์ได้</p>
+      <p>แกมมา-โอริซานอลมี logP สูงกว่า 10 อยู่ในส่วนน้ำมัน จึงใช้ไม่ได้ ส่วนแอนโทไซยานินมี logP ต่ำกว่า 0.7</p>
+      <p style="font-size:16.5px;color:var(--muted)">สอดคล้องกับงานทดลองของไทยปี 2010 (Akkarachiyasit และคณะ) ที่พบว่าไซยานิดิน-3-กลูโคไซด์ยับยั้งเอนไซม์ทั้งสองได้ในหลอดทดลอง</p>
+    </div>
+  </div>
+
+  <h2><span class="no">4</span> จากผลการคำนวณสู่ผลิตภัณฑ์</h2>
+  <div class="steps3">
+    <div class="card"><span class="badge">ขั้นที่ 1 · สกัด</span>
+      <img class="thumb" src="ai_extraction.jpg" alt="" style="height:200px">
+      <p>แช่รำในน้ำที่เป็นกรด กรองแยก แล้วทำให้เข้มข้น ได้<b>ส่วนสกัดน้ำที่มีแอนโทไซยานินสูง</b>
+        ไม่ใช่รำทั้งหมดและไม่ใช่ส่วนน้ำมัน</p></div>
+    <div class="card"><span class="badge">ขั้นที่ 2 · พิสูจน์</span>
+      <img class="thumb" src="efficiency.png" alt="" style="object-fit:contain;background:#fff;height:200px">
+      <p>วัดค่า <b>IC₅₀ กับเอนไซม์ทั้งสองชนิดคู่กัน</b> เทียบกับอะคาร์โบส แล้วรายงานดัชนีความจำเพาะ
+        (IC₅₀ อะไมเลส ÷ IC₅₀ กลูโคซิเดส) เพื่อวัดความแรงและความจำเพาะจริง</p></div>
+    <div class="card"><span class="badge">ขั้นที่ 3 · ผลิตภัณฑ์</span>
+      <img class="thumb" src="ai_jelly.jpg" alt="" style="object-fit:contain;background:#fdf7fb;height:200px">
+      <p>ต้นแบบเครื่องดื่มเจลลี่ไม่เติมน้ำตาล ปรับ pH 3.2–3.5 ฆ่าเชื้อ 80 °C 1 นาที บรรจุขณะร้อน
+        ทดลอง 3 ระดับความเข้มข้น (20/30/40%) ชิมแบบ 9-point hedonic ผู้ทดสอบ ≥ 30 คน</p></div>
+  </div>
+
+  <div class="nums">
+    <div class="num"><div class="v">11 สาร</div><div class="l">ในรำไรซ์เบอร์รี่ที่นำมาเทียบกัน พร้อมยาอ้างอิง 1 ชนิด</div></div>
+    <div class="num"><div class="v">72 การรัน</div><div class="l">2 เอนไซม์ × 12 สาร × 3 รอบ และตรวจความถูกต้องอีก 3 รอบ</div></div>
+    <div class="num"><div class="v">2.04–2.06 Å</div><div class="l">RMSD ของการ re-docking ที่ยืนยันว่าวิธีเชื่อถือได้</div></div>
+    <div class="num"><div class="v">logP &lt; 0.7</div><div class="l">แอนโทไซยานินละลายน้ำได้ ต่างจากกลุ่มที่จับแน่นกว่า</div></div>
+    <div class="num"><div class="v">18–21%</div><div class="l">ไขมันในรำที่ทำให้หืนเร็ว จึงต้องใช้รำสดและสกัดทันที</div></div>
+  </div>
+
+  <div class="foot">
+    <img src="qr.png" alt="">
+    <div>
+      <div class="t">หมุนดูโมเดล 3 มิติ ดูข้อมูลดิบและสคริปต์ทั้งหมดได้ที่ tanachat007.github.io/riceberry-bran-docking</div>
+      <p><span class="w">ข้อจำกัด</span> การจำลองนี้ทำนายการจับ ไม่ใช่ค่าความแรงในการยับยั้ง (IC₅₀) ยังไม่มีการทดลองในหลอดทดลอง
+        และไม่มีการกล่าวอ้างสรรพคุณทางสุขภาพ · ภาพรำข้าว ภาพขั้นตอนการสกัด และภาพผลิตภัณฑ์เป็นภาพประกอบที่สร้างด้วย AI
+        ส่วนกราฟและภาพโมเลกุลทั้งหมดสร้างจากผลการคำนวณจริง</p>
+    </div>
+  </div>
+</div>
+</html>
